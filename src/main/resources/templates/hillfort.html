@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hill Forts of Rajasthan</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Hill Forts of Rajasthan</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_0247_0007-1200-630-20221003103314-q70.webp" alt="Hill Forts of Rajasthan" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+The Hill Forts of Rajasthan are a group of six majestic forts located in Rajasthan, India. 
+They represent the rich history, architecture, and military strength of the Rajput kingdoms.
+</p>
+
+<h2>History</h2>
+<p>
+The Hill Forts of Rajasthan, located in Rajasthan, include six major forts: Chittorgarh, Kumbhalgarh, Ranthambore, Gagron, Amber (Jaipur), and Jaisalmer. Built between the 8th and 18th centuries, they represent the power and culture of the Rajput kingdoms.
+<br><br>
+These forts are massive structures, sometimes extending up to 20 km, and are strategically built using natural defenses like hills, forests, rivers, and deserts. Inside the fort walls are palaces, temples, markets, and even entire towns, showing advanced urban planning and rich courtly life.
+<br><br>
+Each fort has unique features—Chittorgarh is linked with Rajput bravery, Kumbhalgarh has one of the longest walls, Ranthambore is surrounded by forests, Gagron is protected by rivers, Amber shows Rajput-Mughal style, and Jaisalmer is a living desert fort.
+<br><br>
+The forts also include water harvesting systems, temples, and artistic architecture influenced by Rajput, Mughal, and other regional styles.
+</p>
+
+<h3>Significance</h3>
+<p>
+These forts are outstanding examples of Rajput military architecture, culture, and traditions, reflecting bravery, art, and the lifestyle of medieval India.
+</p>
+
+<h2>Architecture</h2>
+<p>
+The forts are known for their massive walls, gateways, palaces, temples, and water systems. 
+They combine military architecture with artistic design.
+<br><br>
+Each fort reflects unique features such as large courtyards, stepwells, and strong fortifications.
+</p>
+
+<h2>Importance</h2>
+<p>
+These forts represent the bravery, culture, and traditions of the Rajput rulers. 
+They are important historical landmarks and attract tourists from all over the world.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Rajasthan, India<br>
+<b>Famous For:</b> Rajput Fort Architecture<br>
+<b>UNESCO Year:</b> 2013<br>
+<b>Type:</b> Cultural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Hill Forts of Rajasthan</h3>
+        <span class="coords-badge">24.8879° N, 74.6453° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Hill Forts of Rajasthan" 
+         data-lat="24.8879" 
+         data-lng="74.6453" 
+         data-location="Chittorgarh & Kumbhalgarh, Rajasthan" 
+         data-slug="hillfort"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Chittorgarh & Kumbhalgarh, Rajasthan</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=24.8879,74.6453" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=hillfort" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0247_0007-1200-630-20221003103314-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0247_0006-360-360-20220729151941.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0247_0038-360-360-20220729152827.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0247_0048-360-360-20221003103313.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0247_0001-360-360-20130604154615.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0247_0002-360-360-20130604154643.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0247_0005-360-360-20130604154801.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0247_0008-360-360-20130620165627.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0247_0009-360-360-20130620170700.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0247_0010-360-360-20130620165656.webp" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

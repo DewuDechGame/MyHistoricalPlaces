@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Great Living Chola Temples</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Great Living Chola Temples</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_0250_0001-1200-630-20151104152623-q70.webp" alt="Chola Temples" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+The Great Living Chola Temples are a group of magnificent temples located in Tamil Nadu, India. 
+They were built by the Chola dynasty and are known for their grandeur, architecture, and cultural importance.
+</p>
+
+<h2>History</h2>
+<p>
+The Great Living Chola Temples, built by the powerful Chola Empire between the 11th–12th centuries, include three major temples: Brihadisvara Temple (Thanjavur), Brihadisvara Temple (Gangaikondacholapuram), and Airavatesvara Temple (Darasuram). These temples represent the peak of Dravidian architecture, known for their massive vimanas (towers), intricate sculptures, murals, and bronze artworks.
+<br><br>
+The Brihadisvara Temple at Thanjavur, built by Rajaraja I, is the grandest, with a towering vimana and detailed carvings. The Gangaikondacholapuram temple, built by Rajendra I, shows a more refined and curved design. The Airavatesvara Temple, built by Rajaraja II, is smaller but highly decorative, with a unique chariot-shaped mandapa.
+<br><br>
+These temples are called “living” because rituals and worship have continued for over 1000 years, reflecting strong cultural traditions based on Agamic texts.
+</p>
+<h3>Significance</h3>
+<p>
+The Great Living Chola Temples are important for their architectural brilliance, artistic excellence, and continuous religious traditions, showcasing the cultural and technological achievements of the Chola dynasty.
+</p>
+
+<h2>Architecture</h2>
+<p>
+The temples are built in the Dravidian style of architecture and are known for their tall towers (vimanas), 
+intricate carvings, and massive structures.
+<br><br>
+They showcase advanced engineering skills and artistic excellence, especially in stone sculpture and temple design.
+</p>
+
+<h2>Importance</h2>
+<p>
+These temples represent the cultural, artistic, and architectural achievements of the Chola Empire. 
+They are still active places of worship and attract visitors from around the world.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Tamil Nadu, India<br>
+<b>Famous For:</b> Dravidian Temple Architecture<br>
+<b>UNESCO Year:</b> 1987 (extended in 2004)<br>
+<b>Type:</b> Cultural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Great Living Chola Temples</h3>
+        <span class="coords-badge">10.7828° N, 79.1318° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Great Living Chola Temples" 
+         data-lat="10.7828" 
+         data-lng="79.1318" 
+         data-location="Thanjavur, Tamil Nadu" 
+         data-slug="chola"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Thanjavur, Tamil Nadu</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=10.7828,79.1318" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=chola" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0250_0001-1200-630-20151104152623-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/86/142686-004-008E1F51.jpg" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/25/146925-004-70CF4E99.jpg" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/66/250066-004-AF14AC42.jpg" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0250_0001-1200-630-20151104152623-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/86/142686-004-008E1F51.jpg" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/25/146925-004-70CF4E99.jpg" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/66/250066-004-AF14AC42.jpg" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0250_0001-1200-630-20151104152623-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/86/142686-004-008E1F51.jpg" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

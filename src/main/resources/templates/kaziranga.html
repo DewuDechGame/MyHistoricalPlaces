@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kaziranga National Park</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+/* NEW FLEX LAYOUT */
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+/* Image left */
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* Text right */
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+/* Bigger layout */
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+/* Large images */
+.gallery-grid img{
+    width:100%;
+    height:200px; /* increased height */
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Kaziranga National Park</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<!-- LEFT IMAGE -->
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_0337_0001-1200-630-20110920201258-q70.webp" alt="Kaziranga National Park" referrerpolicy="no-referrer">
+</div>
+
+<!-- RIGHT TEXT -->
+<div class="text">
+
+<h2>About</h2>
+<p>
+Kaziranga National Park is located in the state of Assam, India. It is one of the most famous wildlife 
+sanctuaries in the world and is known for its rich biodiversity.
+</p>
+
+<h2>History</h2>
+<p>
+<h3> Behind the Kaziranga Proposed Reserve Forest (1905) </h3>
+
+Turned up in the Golaghat and Nagaon districts of the state of Assam, Kaziranga National Park dates back to the early 20th century, when an American lady ‘Baroness Mary Victoria Leiter Curzon’, who was the wife of Lord Curzon (The Viceroy of India), visited Kaziranga in the year 1904. During that period, Kaziranga had been far-famed for its huge population of rhinoceros, but during her trip in the region, she failed to see any rhinoceros in the forest instead only hoof marks was observed. Well, it was bruited that Balaram Hazarika, the famous Assamese animal tracker showed Baroness Curzon and told her about the urgent requirement for wildlife conservation. Then, she asked her husband to take the action for the preservation of a rhinoceros, which her husband did on November 4, 1904 whilst he suggested for creating a reserve in Kaziranga. Later on, formal documents of that proposal for the formation of the Kaziranga Reserve Forest dated in September, 1905. Therefore, on 1st June, 1905, the Kaziranga Proposed Reserve Forest was made with an area of 232 km2 (90 sq mi).
+
+<h3> Kaziranga-A Reserve Forest and Game Sanctuary (1908-1939) </h3>
+
+Soon after that, a proposal was made to extend the Kaziranga reserve forest towards the east that joins Bokakhat Dhansirimukh road. Locals were against this proposal as their rights like fishing, collection of cane, firewood and grazing would be in danger. Other than this, The European community of tea planters also objected to the same. Lastly, the park was extended by 152 km2 (59 sq mi) to the banks of the Brahmaputra River. In the year 1908, Kaziranga was made a Reserve forest. Later in the year 1916, it was named as the Kaziranga Game Sanctuar, which continued till 1938 whilst hunting was strictly prohibited and visitor’s entry was permitted.
+
+<h3> Declaration of Kaziranga Wildlife Sanctuary and Kaziranga National Park (1950-1974) </h3>
+
+In 1950, the Kaziranga Game Sanctuary was again renamed as Kaziranga Wildlife Sanctuary by P. D. Stracey (The forest conservationist), so as to exonerate the name of hunting ideas. Later in the 1954, the Assam Government passed the Rhinoceros Bill that enforced huge penalties for hunting rhinoceros. In 1968, the government of Assam passed the Assam National Park Act of 1968, for the creation of the national park. Finally, in the year 1974, 430 sq. Km of the area was added and declared as Kaziranga National Park.
+
+<h3> Kaziranga as UNESCO World Heritage Site (1985-2005) </h3>
+
+After the declaration of national park, Kaziranga was soon declared as a UNESCO World Heritage Site in the year 1985, for its unparalleled natural environment. After such a rapid expansion, the park celebrated its 100 years with much flash in the year 2005, in which the descendants of Lord and Lady Curzon were invited for the celebrations. Today, Kaziranga is a World Heritage Site and is probably one of the richest, most picturesque wildlife habitats of southern Asia.
+The park celebrated its centenary with much fanfare in 2005, inviting descendants of Lord and Lady Curzon for the celebrations. Later in the year 2008, Kaziranga National park declared as Tiger Reserve by including Laokhowa & Burachapori Wildlife sanctuaries into its congregation.
+
+
+</p>
+
+<h2>Importance</h2>
+<p>
+The park is home to the largest population of the one-horned rhinoceros. It also protects many endangered 
+species like tigers, elephants, and wild water buffalo. Kaziranga plays a major role in environmental 
+protection and tourism in India.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Assam, India<br>
+<b>Famous For:</b> One-horned Rhinoceros<br>
+<b>UNESCO Year:</b> 1985<br>
+<b>Type:</b> Natural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Kaziranga National Park</h3>
+        <span class="coords-badge">26.5775° N, 93.1711° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Kaziranga National Park" 
+         data-lat="26.5775" 
+         data-lng="93.1711" 
+         data-location="Golaghat & Nagaon, Assam" 
+         data-slug="kaziranga"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Golaghat & Nagaon, Assam</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=26.5775,93.1711" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=kaziranga" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+<!-- <div class="gallery">
+
+<h2>Photo Gallery</h2>
+
+<div class="gallery-grid">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Kaziranga_landscape.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Wild_Water_Buffalo_Kaziranga.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/One-horned_Rhinoceros_Kaziranga.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Kaziranga_landscape.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Wild_Water_Buffalo_Kaziranga.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/One-horned_Rhinoceros_Kaziranga.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Kaziranga_landscape.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Wild_Water_Buffalo_Kaziranga.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/One-horned_Rhinoceros_Kaziranga.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Kaziranga_landscape.jpg">
+</div>
+
+</div> -->
+
+<div class="container">
+    
+    <div class="gallery">
+
+        <h2>Photo Gallery</h2>
+
+        <div class="gallery-grid">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0337_0001-1200-630-20110920201258-q70.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0337_0002-360-360-20110920201300.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0337_0003-360-360-20110920201301.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0337_0004-360-360-20151104152834.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0337_0005-360-360-20151104152924.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0337_0007-360-360-20151104152736.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0337_0008-360-360-20151104152737.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0337_0009-360-360-20151104152737.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0337_0010-360-360-20151104152738.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0337_0011-360-360-20151104152739.webp" referrerpolicy="no-referrer">
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

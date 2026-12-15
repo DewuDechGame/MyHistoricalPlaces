@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahabodhi Temple</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Mahabodhi Temple</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_1056_0001-1200-630-20120601152647-q70.webp" alt="Mahabodhi Temple" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+Mahabodhi Temple is located in Bodh Gaya, Bihar, India. It is one of the most important
+Buddhist pilgrimage sites in the world, as it marks the place where Lord Buddha attained enlightenment.
+</p>
+
+<h2>History</h2>
+<p>
+The Mahabodhi Temple Complex is one of the four holy sites related to the life of the Lord Buddha, and particularly to the attainment of Enlightenment. The first temple was built by Emperor Asoka in the 3rd century B.C., and the present temple dates from the 5th or 6th centuries. It is one of the earliest Buddhist temples built entirely in brick, still standing in India, from the late Gupta period.
+<br><br>
+The Mahabodhi Temple Complex is located in Bodh Gaya, Bihar, about 115 km from Patna. It is one of the most sacred Buddhist sites, as this is where Lord Buddha attained enlightenment under the Bodhi Tree.
+
+The temple was originally built by Emperor Ashoka in the 3rd century BCE, and the current structure dates back to the 5th–6th century CE. It is one of the earliest brick temples in India and has greatly influenced temple architecture.
+
+The complex includes the 50-meter-high main temple, the sacred Bodhi Tree, Vajrasana (Diamond Throne), and several important places where Buddha spent weeks after enlightenment. It is surrounded by ancient stupas, shrines, and meditation paths.
+
+Architecturally, the temple features a tall tower (shikhara), detailed carvings, Buddha statues, and beautifully designed entrances. The sanctum contains a statue of Buddha in a meditation posture.
+
+The site is extremely important in history and religion as it marks the moment Prince Siddhartha became Buddha. Today, it is one of the holiest pilgrimage sites for Buddhists worldwide.
+</p>
+
+<h2>Architecture</h2>
+<p>
+The Mahabodhi Temple is built in a unique brick style and stands about 55 meters tall.
+It features a pyramidal tower with intricate carvings and statues of Buddha.
+The temple complex also includes smaller stupas and shrines around it.
+</p>
+
+<h2>Importance</h2>
+<p>
+Mahabodhi Temple holds immense spiritual importance as the place of enlightenment of Buddha.
+It attracts pilgrims and tourists from all over the world and represents peace,
+meditation, and the spread of Buddhism.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Bodh Gaya, Bihar, India<br>
+<b>Famous For:</b> Buddha’s Enlightenment Site<br>
+<b>UNESCO Year:</b> 2002<br>
+<b>Type:</b> Cultural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Mahabodhi Temple Complex</h3>
+        <span class="coords-badge">24.6960° N, 84.9913° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Mahabodhi Temple Complex" 
+         data-lat="24.696" 
+         data-lng="84.9913" 
+         data-location="Bodh Gaya, Bihar" 
+         data-slug="mahabodhi"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Bodh Gaya, Bihar</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=24.696,84.9913" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=mahabodhi" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+<div class="container">
+    <div class="gallery">
+        <h2>Photo Gallery</h2>
+        <div class="gallery-grid">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1056_0001-1200-630-20120601152647-q70.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1056_0006-360-360-20140612152417.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1056_0007-360-360-20140612152417.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1056_0008-360-360-20140612152418.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1056_0009-360-360-20140612152419.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1056_0010-360-360-20140612152419.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1056_0011-360-360-20140612152420.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1056_0001-1200-630-20120601152647-q70.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1056_0006-360-360-20140612152417.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1056_0007-360-360-20140612152417.webp" referrerpolicy="no-referrer">
+        </div>
+    </div>
+</div>
+
+</div>
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

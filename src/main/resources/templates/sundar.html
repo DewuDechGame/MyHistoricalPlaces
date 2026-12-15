@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sundarbans National Park</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Sundarbans National Park</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://cdn.britannica.com/79/292579-050-3B058DDA/Majestic-Bengal-Tiger-Sundarbans-Mangrove-Forest.jpg" alt="Sundarbans National Park" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+Sundarbans National Park is located in West Bengal, India. 
+It is the largest mangrove forest in the world and is famous for its unique ecosystem.
+</p>
+
+<h2>History</h2>
+<p>
+Sundarbans National Park is located in West Bengal and forms part of the vast Ganges–Brahmaputra delta shared with Bangladesh. It is the largest mangrove forest in the world, covering land and water with a network of rivers, creeks, and islands.
+<br><br>
+The park is famous for its unique ecosystem where land and water constantly change due to tides and sediment flow. It is home to the largest population of Royal Bengal Tiger, known for its ability to swim and adapt to the mangrove habitat. Other important species include Irrawaddy dolphins, reptiles like king cobras, and many migratory birds.
+<br><br>
+The Sundarbans also act as a natural barrier against cyclones, protect coastlines, and support rich biodiversity with around 78 species of mangroves.
+</p>
+<h2>Significance</h2>
+<p>
+Sundarbans National Park is important for its unique mangrove ecosystem, rich wildlife, and ecological role in protecting coastal regions, making it one of the most valuable natural heritage sites in the world.
+</p>
+
+<h2>Natural Features</h2>
+<p>
+The park is made up of dense mangrove forests, rivers, and tidal waterways. 
+It is home to the famous Royal Bengal Tiger, which is adapted to living in water-rich environments.
+<br><br>
+Other wildlife includes crocodiles, deer, and many species of birds and fish.
+</p>
+
+<h2>Importance</h2>
+<p>
+Sundarbans plays a vital role in protecting coastal areas from storms and maintaining ecological balance. 
+It is also important for wildlife conservation and supports local communities.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> West Bengal, India<br>
+<b>Famous For:</b> Mangrove Forest and Bengal Tiger<br>
+<b>UNESCO Year:</b> 1987<br>
+<b>Type:</b> Natural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Sundarbans National Park</h3>
+        <span class="coords-badge">21.9497° N, 88.8999° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Sundarbans National Park" 
+         data-lat="21.9497" 
+         data-lng="88.8999" 
+         data-location="South 24 Parganas, West Bengal" 
+         data-slug="sundar"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 South 24 Parganas, West Bengal</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=21.9497,88.8999" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=sundar" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://cdn.britannica.com/79/292579-050-3B058DDA/Majestic-Bengal-Tiger-Sundarbans-Mangrove-Forest.jpg" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/76/292576-050-E38A257C/Sundari-tree-Heritiera-fomes-forest-Sundarbans-river-delta.jpg" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/77/292577-050-C920A6E6/Spotted-Deer-Chital-deer-species-found-Sundarbans.jpg" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/79/292579-050-3B058DDA/Majestic-Bengal-Tiger-Sundarbans-Mangrove-Forest.jpg" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/76/292576-050-E38A257C/Sundari-tree-Heritiera-fomes-forest-Sundarbans-river-delta.jpg" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/77/292577-050-C920A6E6/Spotted-Deer-Chital-deer-species-found-Sundarbans.jpg" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/79/292579-050-3B058DDA/Majestic-Bengal-Tiger-Sundarbans-Mangrove-Forest.jpg" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/76/292576-050-E38A257C/Sundari-tree-Heritiera-fomes-forest-Sundarbans-river-delta.jpg" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/77/292577-050-C920A6E6/Spotted-Deer-Chital-deer-species-found-Sundarbans.jpg" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/79/292579-050-3B058DDA/Majestic-Bengal-Tiger-Sundarbans-Mangrove-Forest.jpg" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

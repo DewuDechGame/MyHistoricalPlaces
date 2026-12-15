@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Group of Monuments at Pattadakal</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Group of Monuments at Pattadakal</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_0239_0001-1200-630-20090918174041-q70.webp" alt="Pattadakal Monuments" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+Pattadakal is a historic site located in Karnataka, India. It is famous for its group of temples 
+that represent a blend of northern (Nagara) and southern (Dravidian) architectural styles.
+</p>
+
+<h2>History</h2>
+<p>
+Pattadakal, located in Karnataka on the banks of the Malaprabha River, was an important centre of the Early Chalukya dynasty (7th–8th century CE). Earlier known as Kisuvolal, it served as a royal site for coronations and temple construction. It was declared a UNESCO World Heritage Site in 1987.
+<br><br>
+The site represents the culmination of Early Chalukyan architecture, combining both Dravidian (South Indian) and Nagara (North Indian) styles. Temples here follow the basic plan of garbhagriha (sanctum), antarala (vestibule), mandapa (hall), and shikhara (tower), and are mainly dedicated to Lord Shiva.
+<br><br>
+<h3>Important Temples</h3>
+<br>
+<h4>Virupaksha Temple</h4> – built by Queen Lokamahadevi; the most developed and grand temple, inspired by Kanchipuram architecture.
+<br>
+<h4>Mallikarjuna Temple</h4> – similar to Virupaksha, built by another queen.
+<br>
+<h4>Sangameswara Temple</h4> – early example with simple Dravidian style.
+<br>
+<h4>Papanatha Temple</h4> – largest in Nagara style with detailed carvings.
+<br>
+<h4>Galaganatha, Kadasiddheswara, Jambulingeswara, Kasivisweswara</h4> – show evolution of temple styles.
+<br><br>
+A Jain Temple was later added during the Rashtrakuta period. The complex also includes a monolithic pillar with inscriptions.
+<br><br>
+<h3>Features</h3>
+<br><br>
+Rich carvings depicting scenes from the Ramayana, Mahabharata, and Puranas
+<br>
+Use of stone masonry, pillars, and decorative friezes
+<br>
+Blend of different architectural styles in one site
+<br>
+</p>
+<h3>Significance</h3>
+<p>
+Pattadakal marks the peak of Early Chalukyan temple architecture and shows the transition and fusion of northern and southern styles, influencing later temple designs like those of the Hoysalas.
+</p>
+
+<h2>Architecture</h2>
+<p>
+The temples at Pattadakal are known for their unique combination of architectural styles. 
+Some temples follow the Dravidian style while others show Nagara style influences.
+<br><br>
+Important temples include the Virupaksha Temple, Mallikarjuna Temple, and Papanatha Temple. 
+The carvings on these temples depict scenes from Hindu epics like the Ramayana and Mahabharata.
+</p>
+
+<h2>Importance</h2>
+<p>
+Pattadakal is an important example of early temple architecture in India. It shows how different 
+architectural styles were combined and developed. It is also a major tourist attraction and 
+heritage site.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Karnataka, India<br>
+<b>Famous For:</b> Temple Architecture (Nagara & Dravidian styles)<br>
+<b>UNESCO Year:</b> 1987<br>
+<b>Type:</b> Cultural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Group of Monuments at Pattadakal</h3>
+        <span class="coords-badge">15.9486° N, 75.8160° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Group of Monuments at Pattadakal" 
+         data-lat="15.9486" 
+         data-lng="75.816" 
+         data-location="Bagalkot, Karnataka" 
+         data-slug="pattadakal"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Bagalkot, Karnataka</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=15.9486,75.816" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=pattadakal" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0239_0001-1200-630-20090918174041-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/29/127629-004-6977450F.jpg" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0239_0001-1200-630-20090918174041-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/29/127629-004-6977450F.jpg" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0239_0001-1200-630-20090918174041-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/29/127629-004-6977450F.jpg" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0239_0001-1200-630-20090918174041-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/29/127629-004-6977450F.jpg" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0239_0001-1200-630-20090918174041-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/29/127629-004-6977450F.jpg" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

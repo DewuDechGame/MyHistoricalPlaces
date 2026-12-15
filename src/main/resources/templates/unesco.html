@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNESCO World Heritage Sites in India - Directory</title>
+    
+    <!-- Terracotta Master Stylesheet -->
+    <link rel="stylesheet" href="terracotta-theme.css">
+</head>
+<body>
+
+<!-- Unified Terracotta Navbar -->
+<header class="site-navbar">
+    <a href="home" class="brand-container">
+        <svg class="brand-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M24 6L6 16H42L24 6Z" fill="#F4C49B"/>
+            <rect x="6" y="16" width="36" height="3" fill="#F4C49B"/>
+            <rect x="9" y="21" width="4.5" height="17" rx="1" fill="#F4C49B"/>
+            <rect x="17.2" y="21" width="4.5" height="17" rx="1" fill="#F4C49B"/>
+            <rect x="25.8" y="21" width="4.5" height="17" rx="1" fill="#F4C49B"/>
+            <rect x="34.5" y="21" width="4.5" height="17" rx="1" fill="#F4C49B"/>
+            <rect x="6" y="38" width="36" height="3" fill="#F4C49B"/>
+            <rect x="4" y="41" width="40" height="3" rx="0.5" fill="#F4C49B"/>
+        </svg>
+        <div class="brand-text">
+            <span class="brand-name">UNESCO</span>
+            <span class="brand-subtitle">World Heritage Sites in India</span>
+        </div>
+    </a>
+    <nav class="nav-links">
+        <a href="home" class="nav-link">Home</a>
+        <a href="category" class="nav-link">Gallery</a>
+        <a href="unesco" class="nav-link active">UNESCO Sites</a>
+        <a href="map" class="nav-link">Interactive Map</a>
+        <button class="nav-search-btn" title="Search Sites" onclick="document.getElementById('site-search-input').focus()">🔍</button>
+    </nav>
+</header>
+
+<!-- Hero / Title Banner (Panel 2) -->
+<section class="page-hero-banner">
+    <h1 class="page-hero-title">UNESCO World Heritage Sites in India</h1>
+    <p class="page-hero-subtitle">Discover India's 40 UNESCO World Heritage Sites, including cultural, natural and mixed sites.</p>
+</section>
+
+<!-- Filter Pills & Search Bar (Panel 2) -->
+<div class="filter-search-container">
+    <div class="filter-pills" id="category-filters">
+        <button class="filter-pill active" data-filter="all">All (40)</button>
+        <button class="filter-pill" data-filter="Cultural">Cultural (32)</button>
+        <button class="filter-pill" data-filter="Natural">Natural (7)</button>
+        <button class="filter-pill" data-filter="Mixed">Mixed (1)</button>
+    </div>
+    <div class="search-field-box">
+        <span class="search-field-icon">🔍</span>
+        <input type="text" id="site-search-input" placeholder="Search site, state or keyword..." autocomplete="off">
+    </div>
+</div>
+
+<!-- 4-Column Card Grid (Panel 2) -->
+<main class="places-grid-container">
+    <div class="places-grid" id="sites-card-grid">
+
+        <!-- 1. Taj Mahal -->
+        <div class="heritage-card" data-category="Cultural" data-title="Taj Mahal" data-state="Uttar Pradesh">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0252_0008-1200-630-20250108121530-q70.webp" alt="Taj Mahal" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Taj Mahal</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Agra, Uttar Pradesh</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 1983</span>
+                </div>
+                <a href="taj" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 2. Group of Monuments at Hampi -->
+        <div class="heritage-card" data-category="Cultural" data-title="Group of Monuments at Hampi" data-state="Karnataka">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0241_0001-1200-630-20151104152714-q70.webp" alt="Group of Monuments at Hampi" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Group of Monuments at Hampi</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Karnataka</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 1986</span>
+                </div>
+                <a href="hampi" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 3. Ajanta Caves -->
+        <div class="heritage-card" data-category="Cultural" data-title="Ajanta Caves" data-state="Maharashtra">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0242_0001-1200-630-20151105103730-q70.webp" alt="Ajanta Caves" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Ajanta Caves</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Maharashtra</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 1983</span>
+                </div>
+                <a href="ajanta" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 4. Kaziranga National Park -->
+        <div class="heritage-card" data-category="Natural" data-title="Kaziranga National Park" data-state="Assam">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0337_0001-1200-630-20110920201258-q70.webp" alt="Kaziranga National Park" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge natural">NATURAL</span>
+                <h3 class="card-title">Kaziranga National Park</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Assam</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 1985</span>
+                </div>
+                <a href="kaziranga" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 5. Agra Fort -->
+        <div class="heritage-card" data-category="Cultural" data-title="Agra Fort" data-state="Uttar Pradesh">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0251_0010-1200-630-20240807180746-q70.webp" alt="Agra Fort" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Agra Fort</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Agra, Uttar Pradesh</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 1983</span>
+                </div>
+                <a href="agrafort" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 6. Rock Shelters of Bhimbetka -->
+        <div class="heritage-card" data-category="Cultural" data-title="Rock Shelters of Bhimbetka" data-state="Madhya Pradesh">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0925_0001-1200-630-20090918194407-q70.webp" alt="Rock Shelters of Bhimbetka" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Rock Shelters of Bhimbetka</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Raisen, Madhya Pradesh</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 2003</span>
+                </div>
+                <a href="bhimbetka" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 7. Champaner-Pavagadh -->
+        <div class="heritage-card" data-category="Cultural" data-title="Champaner-Pavagadh Archaeological Park" data-state="Gujarat">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_1101_0001-1200-630-20151105103807-q70.webp" alt="Champaner-Pavagadh" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Champaner-Pavagadh</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Panchmahal, Gujarat</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 2004</span>
+                </div>
+                <a href="champaner" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 8. Great Living Chola Temples -->
+        <div class="heritage-card" data-category="Cultural" data-title="Great Living Chola Temples" data-state="Tamil Nadu">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0250_0001-1200-630-20151104152623-q70.webp" alt="Great Living Chola Temples" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Great Living Chola Temples</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Thanjavur, Tamil Nadu</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 1987</span>
+                </div>
+                <a href="chola" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 9. Churches and Convents of Goa -->
+        <div class="heritage-card" data-category="Cultural" data-title="Churches and Convents of Goa" data-state="Goa">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0234_0001-1200-630-20151104152411-q70.webp" alt="Churches and Convents of Goa" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Churches and Convents of Goa</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Velha Goa, Goa</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 1986</span>
+                </div>
+                <a href="churchesgoa" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 10. Architectural Work of Le Corbusier -->
+        <div class="heritage-card" data-category="Cultural" data-title="The Architectural Work of Le Corbusier" data-state="Chandigarh">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_1321_0036-1200-630-20221003172203-q70.webp" alt="The Architectural Work of Le Corbusier" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Work of Le Corbusier</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Chandigarh</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 2016</span>
+                </div>
+                <a href="corbusier" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 11. Chhatrapati Shivaji Maharaj Terminus -->
+        <div class="heritage-card" data-category="Cultural" data-title="Chhatrapati Shivaji Maharaj Terminus" data-state="Maharashtra">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0945_0001-1200-630-20080618172113-q70.webp" alt="Chhatrapati Shivaji Maharaj Terminus" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">CST Mumbai</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Mumbai, Maharashtra</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 2004</span>
+                </div>
+                <a href="cstmumbai" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 12. Dholavira -->
+        <div class="heritage-card" data-category="Cultural" data-title="Dholavira: a Harappan City" data-state="Gujarat">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_1645_0008-1200-630-20230214173649-q70.webp" alt="Dholavira" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Dholavira: Harappan City</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Kutch, Gujarat</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 2021</span>
+                </div>
+                <a href="dholavira" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 13. Elephanta Caves -->
+        <div class="heritage-card" data-category="Cultural" data-title="Elephanta Caves" data-state="Maharashtra">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0244_0004-1200-630-20100705114254-q70.webp" alt="Elephanta Caves" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Elephanta Caves</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Mumbai, Maharashtra</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 1987</span>
+                </div>
+                <a href="elephanta" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 14. Ellora Caves -->
+        <div class="heritage-card" data-category="Cultural" data-title="Ellora Caves" data-state="Maharashtra">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0243_0001-1200-630-20151104152442-q70.webp" alt="Ellora Caves" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Ellora Caves</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Maharashtra</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 1983</span>
+                </div>
+                <a href="ellora" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 15. Fatehpur Sikri -->
+        <div class="heritage-card" data-category="Cultural" data-title="Fatehpur Sikri" data-state="Uttar Pradesh">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0255_0001-1200-630-20110920200713-q70.webp" alt="Fatehpur Sikri" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Fatehpur Sikri</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Agra, Uttar Pradesh</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 1986</span>
+                </div>
+                <a href="fatepur" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 16. Great Himalayan National Park -->
+        <div class="heritage-card" data-category="Natural" data-title="Great Himalayan National Park" data-state="Himachal Pradesh">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_1406_0008-1200-630-20231018172652-q70.webp" alt="Great Himalayan National Park" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge natural">NATURAL</span>
+                <h3 class="card-title">Great Himalayan Park</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Kullu, Himachal Pradesh</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 2014</span>
+                </div>
+                <a href="ghimalayan" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 17. Hill Forts of Rajasthan -->
+        <div class="heritage-card" data-category="Cultural" data-title="Hill Forts of Rajasthan" data-state="Rajasthan">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0247_0007-1200-630-20221003103314-q70.webp" alt="Hill Forts of Rajasthan" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Hill Forts of Rajasthan</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Rajasthan</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 2013</span>
+                </div>
+                <a href="hillfort" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 18. Sacred Ensembles of the Hoysalas -->
+        <div class="heritage-card" data-category="Cultural" data-title="Sacred Ensembles of the Hoysalas" data-state="Karnataka">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_1670_0003-1200-630-20220504115040-q70.webp" alt="Sacred Ensembles of the Hoysalas" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Sacred Hoysala Ensembles</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Belur & Halebidu, Karnataka</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 2023</span>
+                </div>
+                <a href="hoysala" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 19. Humayun's Tomb -->
+        <div class="heritage-card" data-category="Cultural" data-title="Humayun's Tomb" data-state="Delhi">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0232_0005-1200-630-20210425155601-q70.webp" alt="Humayun's Tomb" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Humayun's Tomb</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>New Delhi</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 1993</span>
+                </div>
+                <a href="humayun" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 20. Jaipur City -->
+        <div class="heritage-card" data-category="Cultural" data-title="Jaipur City" data-state="Rajasthan">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_1605_0013-1200-630-20221005171943-q70.webp" alt="Jaipur City" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Jaipur City</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Jaipur, Rajasthan</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 2019</span>
+                </div>
+                <a href="jaipur" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 21. Jantar Mantar -->
+        <div class="heritage-card" data-category="Cultural" data-title="The Jantar Mantar" data-state="Rajasthan">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_1338_0001-1200-630-20100729154745-q70.webp" alt="The Jantar Mantar" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">The Jantar Mantar</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Jaipur, Rajasthan</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 2010</span>
+                </div>
+                <a href="jantarmantar" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 22. Keoladeo National Park -->
+        <div class="heritage-card" data-category="Natural" data-title="Keoladeo National Park" data-state="Rajasthan">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0340_0001-1200-630-20110923001811-q70.webp" alt="Keoladeo National Park" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge natural">NATURAL</span>
+                <h3 class="card-title">Keoladeo National Park</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Bharatpur, Rajasthan</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 1985</span>
+                </div>
+                <a href="keoladeo" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 23. Khajuraho Group of Monuments -->
+        <div class="heritage-card" data-category="Cultural" data-title="Khajuraho Group of Monuments" data-state="Madhya Pradesh">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0240_0001-1200-630-20130801164256-q70.webp" alt="Khajuraho Group of Monuments" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Khajuraho Monuments</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Madhya Pradesh</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 1986</span>
+                </div>
+                <a href="khajuraho" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 24. Khangchendzonga National Park -->
+        <div class="heritage-card" data-category="Mixed" data-title="Khangchendzonga National Park" data-state="Sikkim">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_1513_0001-1200-630-20160616155229-q70.webp" alt="Khangchendzonga National Park" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge mixed">MIXED</span>
+                <h3 class="card-title">Khangchendzonga Park</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Sikkim</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 2016</span>
+                </div>
+                <a href="khangehendzonga" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 25. Sun Temple, Konârak -->
+        <div class="heritage-card" data-category="Cultural" data-title="Sun Temple, Konârak" data-state="Odisha">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0246_0003-1200-630-20140224103928-q70.webp" alt="Sun Temple, Konârak" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Sun Temple, Konârak</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Puri, Odisha</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 1984</span>
+                </div>
+                <a href="konark" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 26. Monuments at Mahabalipuram -->
+        <div class="heritage-card" data-category="Cultural" data-title="Group of Monuments at Mahabalipuram" data-state="Tamil Nadu">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0249_0001-1200-630-20090918173439-q70.webp" alt="Monuments at Mahabalipuram" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Mahabalipuram Monuments</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Tamil Nadu</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 1984</span>
+                </div>
+                <a href="mahabalipuram" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 27. Mahabodhi Temple Complex -->
+        <div class="heritage-card" data-category="Cultural" data-title="Mahabodhi Temple Complex" data-state="Bihar">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_1056_0001-1200-630-20120601152647-q70.webp" alt="Mahabodhi Temple Complex" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Mahabodhi Temple Complex</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Bodh Gaya, Bihar</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 2002</span>
+                </div>
+                <a href="mahabodhi" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 28. Manas Wildlife Sanctuary -->
+        <div class="heritage-card" data-category="Natural" data-title="Manas Wildlife Sanctuary" data-state="Assam">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0338_0001-1200-630-20151104152958-q70.webp" alt="Manas Wildlife Sanctuary" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge natural">NATURAL</span>
+                <h3 class="card-title">Manas Wildlife Sanctuary</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Assam</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 1985</span>
+                </div>
+                <a href="manas" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 29. Mountain Railways of India -->
+        <div class="heritage-card" data-category="Cultural" data-title="Mountain Railways of India" data-state="West Bengal">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0944_0014-1200-630-20151104153059-q70.webp" alt="Mountain Railways of India" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Mountain Railways of India</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Darjeeling / Nilgiri / Kalka</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 1999</span>
+                </div>
+                <a href="mrailways" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 30. Nalanda Mahavihara -->
+        <div class="heritage-card" data-category="Cultural" data-title="Archaeological Site of Nalanda Mahavihara" data-state="Bihar">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_1502_0010-1200-630-20160616154106-q70.webp" alt="Archaeological Site of Nalanda Mahavihara" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Nalanda Mahavihara</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Nalanda, Bihar</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 2016</span>
+                </div>
+                <a href="nalandamahavihar" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 31. Nanda Devi and Valley of Flowers -->
+        <div class="heritage-card" data-category="Natural" data-title="Nanda Devi and Valley of Flowers National Parks" data-state="Uttarakhand">
+            <div class="card-img-wrap">
+                <img src="https://cdn.britannica.com/94/242894-004-82174228.jpg" alt="Nanda Devi & Valley of Flowers" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge natural">NATURAL</span>
+                <h3 class="card-title">Nanda Devi & Valley of Flowers</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Chamoli, Uttarakhand</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 1988</span>
+                </div>
+                <a href="nanda" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 32. Group of Monuments at Pattadakal -->
+        <div class="heritage-card" data-category="Cultural" data-title="Group of Monuments at Pattadakal" data-state="Karnataka">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0239_0001-1200-630-20090918174041-q70.webp" alt="Group of Monuments at Pattadakal" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Monuments at Pattadakal</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Bagalkot, Karnataka</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 1987</span>
+                </div>
+                <a href="pattadakal" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 33. Qutb Minar -->
+        <div class="heritage-card" data-category="Cultural" data-title="Qutb Minar and its Monuments" data-state="Delhi">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0233_0001-1200-630-20151104153142-q70.webp" alt="Qutb Minar" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Qutb Minar & Monuments</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Delhi</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 1993</span>
+                </div>
+                <a href="qutub" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 34. Rani-ki-Vav -->
+        <div class="heritage-card" data-category="Cultural" data-title="Rani-ki-Vav" data-state="Gujarat">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0922_0004-1200-630-20230214171746-q70.webp" alt="Rani-ki-Vav" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Rani-ki-Vav (Stepwell)</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Patan, Gujarat</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 2014</span>
+                </div>
+                <a href="ranikivav" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 35. Red Fort Complex -->
+        <div class="heritage-card" data-category="Cultural" data-title="Red Fort Complex" data-state="Delhi">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0231_0001-1200-630-20110920200330-q70.webp" alt="Red Fort Complex" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Red Fort Complex</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Delhi</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 2007</span>
+                </div>
+                <a href="redfort" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 36. Buddhist Monuments at Sanchi -->
+        <div class="heritage-card" data-category="Cultural" data-title="Buddhist Monuments at Sanchi" data-state="Madhya Pradesh">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_0524_0001-1200-630-20090918192408-q70.webp" alt="Buddhist Monuments at Sanchi" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Monuments at Sanchi</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Raisen, Madhya Pradesh</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 1989</span>
+                </div>
+                <a href="sanchi" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 37. Santiniketan -->
+        <div class="heritage-card" data-category="Cultural" data-title="Santiniketan" data-state="West Bengal">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_1375_0001-1200-630-20250507162324-q70.webp" alt="Santiniketan" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Santiniketan</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Birbhum, West Bengal</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 2023</span>
+                </div>
+                <a href="santiniketan" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 38. Sundarbans National Park -->
+        <div class="heritage-card" data-category="Natural" data-title="Sundarbans National Park" data-state="West Bengal">
+            <div class="card-img-wrap">
+                <img src="https://cdn.britannica.com/79/292579-050-3B058DDA/Majestic-Bengal-Tiger-Sundarbans-Mangrove-Forest.jpg" alt="Sundarbans National Park" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge natural">NATURAL</span>
+                <h3 class="card-title">Sundarbans National Park</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>West Bengal</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 1987</span>
+                </div>
+                <a href="sundar" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 39. Victorian Gothic and Art Deco Ensembles -->
+        <div class="heritage-card" data-category="Cultural" data-title="Victorian Gothic and Art Deco Ensembles of Mumbai" data-state="Maharashtra">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_1480_0015-1200-630-20231018162844-q70.webp" alt="Victorian Gothic and Art Deco Ensembles" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge cultural">CULTURAL</span>
+                <h3 class="card-title">Victorian & Art Deco Mumbai</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Mumbai, Maharashtra</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 2018</span>
+                </div>
+                <a href="victorianmumbai" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 40. Western Ghats -->
+        <div class="heritage-card" data-category="Natural" data-title="Western Ghats" data-state="Maharashtra Karnataka Kerala Tamil Nadu">
+            <div class="card-img-wrap">
+                <img src="https://whc.unesco.org/uploads/thumbs/site_1342_0005-1200-630-20131017190939-q70.webp" alt="Western Ghats" loading="lazy" referrerpolicy="no-referrer">
+            </div>
+            <div class="card-content">
+                <span class="card-badge natural">NATURAL</span>
+                <h3 class="card-title">Western Ghats</h3>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📍</span>
+                    <span>Sahyadri Mountain Range</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="card-meta-icon">📅</span>
+                    <span>Year: 2012</span>
+                </div>
+                <a href="wghats" class="card-cta-btn">View Details &rarr;</a>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+<footer class="site-footer">
+    <p>&copy; 2026 Historical Places of India &bull; UNESCO World Heritage Sites</p>
+</footer>
+
+<!-- Interactive Search & Filtering JavaScript -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const filterButtons = document.querySelectorAll("#category-filters .filter-pill");
+    const searchInput = document.getElementById("site-search-input");
+    const cards = document.querySelectorAll(".heritage-card");
+
+    let currentCategory = "all";
+    let searchQuery = "";
+
+    function filterCards() {
+        cards.forEach(card => {
+            const category = card.getAttribute("data-category");
+            const title = (card.getAttribute("data-title") || "").toLowerCase();
+            const state = (card.getAttribute("data-state") || "").toLowerCase();
+
+            const matchesCategory = (currentCategory === "all") || (category.toLowerCase() === currentCategory.toLowerCase());
+            const matchesSearch = !searchQuery || title.includes(searchQuery) || state.includes(searchQuery);
+
+            if (matchesCategory && matchesSearch) {
+                card.style.display = "flex";
+            } else {
+                card.style.display = "none";
+            }
+        });
+    }
+
+    filterButtons.forEach(btn => {
+        btn.addEventListener("click", function () {
+            filterButtons.forEach(b => b.classList.remove("active"));
+            this.classList.add("active");
+            currentCategory = this.getAttribute("data-filter");
+            filterCards();
+        });
+    });
+
+    searchInput.addEventListener("input", function () {
+        searchQuery = this.value.trim().toLowerCase();
+        filterCards();
+    });
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Western Ghats</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Western Ghats</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_1342_0005-1200-630-20131017190939-q70.webp" alt="Western Ghats" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+The Western Ghats is a mountain range that runs along the western coast of India. 
+It is one of the most important biodiversity hotspots in the world and is known for 
+its rich variety of plants and animals.
+</p>
+
+<h2>History</h2>
+<p>
+The Western Ghats are a mountain range running parallel to India’s western coast across states like Kerala, Karnataka, Maharashtra, Tamil Nadu, Goa, and Gujarat. Stretching about 1,600 km, they are older than the Himalayas and are of great geological and ecological importance.
+<br><br>
+The Western Ghats play a key role in influencing the Indian monsoon, acting as a barrier to rain-bearing winds and helping regulate the tropical climate. The region contains dense forests, rivers, and unique ecosystems like shola forests and grasslands.
+<br><br>
+It is one of the world’s biodiversity hotspots, with very high levels of plant and animal diversity and endemism. The region is home to hundreds of threatened species, including the Asian Elephant, Tiger, Nilgiri Tahr, and Lion-tailed Macaque.
+</p>
+<h3>Significance</h3>
+<p>
+The Western Ghats are vital for biodiversity conservation, climate regulation, and water resources. They represent an outstanding example of natural processes, evolution, and rich ecological diversity.
+</p>
+
+<h2>Natural Features</h2>
+<p>
+The Western Ghats include forests, hills, rivers, waterfalls, and wildlife sanctuaries. 
+It supports a wide range of species, including many endangered animals like the lion-tailed 
+macaque and Nilgiri tahr.
+<br><br>
+The region is also a major source of rivers that provide water to many parts of India.
+</p>
+
+<h2>Importance</h2>
+<p>
+The Western Ghats are essential for maintaining ecological balance and climate stability. 
+They support biodiversity, agriculture, and water resources, making them one of the most 
+valuable natural regions in India.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Maharashtra, Karnataka, Kerala, Tamil Nadu<br>
+<b>Famous For:</b> Biodiversity and Mountain Ecosystem<br>
+<b>UNESCO Year:</b> 2012<br>
+<b>Type:</b> Natural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Western Ghats</h3>
+        <span class="coords-badge">11.5300° N, 76.5800° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Western Ghats" 
+         data-lat="11.53" 
+         data-lng="76.58" 
+         data-location="Sahyadri Mountain Range, Western India" 
+         data-slug="wghats"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Sahyadri Mountain Range, Western India</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=11.53,76.58" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=wghats" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1342_0005-1200-630-20131017190939-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1342_0001-360-360-20110531105607.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1342_0002-360-360-20120621151849.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1342_0003-360-360-20120621152032.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1342_0004-360-360-20120621152142.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1342_0006-360-360-20120621152716.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1342_0005-1200-630-20131017190939-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1342_0001-360-360-20110531105607.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1342_0002-360-360-20120621151849.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1342_0003-360-360-20120621152032.webp" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

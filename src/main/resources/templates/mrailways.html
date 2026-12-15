@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mountain Railways of India</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Mountain Railways of India</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_0944_0014-1200-630-20151104153059-q70.webp" alt="Mountain Railways of India" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+The Mountain Railways of India are a group of historic railway lines built in the mountainous regions of India. 
+They are known for their engineering excellence and scenic beauty.
+</p>
+
+<h2>History</h2>
+<p>
+The Mountain Railways of India is a unique collection of three historic hill railways that demonstrate exceptional engineering in mountainous terrain.
+<br><br>
+It includes the Darjeeling Himalayan Railway (1881), Nilgiri Mountain Railway (1908), and Kalka Shimla Railway (1903). These railways were built during the colonial period to connect remote hill regions with the plains.
+<br><br>
+</p>
+<h2>Key Features</h2>
+<p>
+Built in difficult mountain terrain using innovative engineering techniques
+<br>
+Includes features like loops, zig-zags, tunnels, and bridges
+<br>
+Nilgiri railway uses a rack-and-pinion system for steep slopes
+<br>
+All three railways are still fully operational
+</p>
+<h2>Importance</h2>
+<p>
+The Mountain Railways of India represent the technological achievements of the 19th–20th centuries and played a major role in improving transport, tourism, and economic development in hill regions.
+</p>
+
+<h2>Features</h2>
+<p>
+These railways pass through steep hills, tunnels, bridges, and curves. 
+They use special engineering techniques to handle difficult terrains.
+<br><br>
+They offer breathtaking views of mountains, forests, and valleys.
+</p>
+
+<h2>Importance</h2>
+<p>
+The Mountain Railways of India represent outstanding engineering achievements and are still in use today. 
+They are popular tourist attractions and an important part of India’s heritage.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> West Bengal, Tamil Nadu, Himachal Pradesh<br>
+<b>Famous For:</b> Hill Railways and Engineering Marvels<br>
+<b>UNESCO Year:</b> 1999–2008<br>
+<b>Type:</b> Cultural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Mountain Railways of India</h3>
+        <span class="coords-badge">27.0360° N, 88.2627° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Mountain Railways of India" 
+         data-lat="27.036" 
+         data-lng="88.2627" 
+         data-location="Darjeeling / Nilgiri / Kalka-Shimla" 
+         data-slug="mrailways"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Darjeeling / Nilgiri / Kalka-Shimla</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=27.036,88.2627" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=mrailways" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0944_0014-1200-630-20151104153059-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0944_0003-360-360-20151104153052.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0944_0004-360-360-20151104153053.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0944_0005-360-360-20151104153053.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0944_0006-360-360-20151104153054.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0944_0007-360-360-20151104153055.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0944_0008-360-360-20151104153055.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0944_0009-360-360-20151104153056.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0944_0010-360-360-20151104153057.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0944_0012-360-360-20151104153057.webp" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nalanda Mahavihara</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Nalanda Mahavihara</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_1502_0010-1200-630-20160616154106-q70.webp" alt="Nalanda Mahavihara" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+Nalanda Mahavihara, located in Bihar, India, was one of the world's first residential universities 
+and a renowned center of learning in ancient India. It attracted scholars from all over Asia 
+and played a major role in the development of education, philosophy, and Buddhism.
+</p>
+
+<h2>History</h2>
+<p>
+Nalanda, ancient university and Buddhist monastic centre southwest of Bihar Sharif in central Bihar state, northeastern India. Nalanda’s traditional history dates to the time of the Buddha (6th–5th centuries bce) and Mahavira, the founder of the Jaina religion. According to a later Tibetan source, Nagarjuna (the 2nd–3rd-century ce Buddhist philosopher) began his studies there. Extensive excavations carried out by the Archaeological Survey of India indicate, however, that the foundation of the monasteries belongs to the Gupta period (5th century ce). The powerful 7th-century ruler of Kanauj (Kannauj), Harshavardhana, is reported to have contributed to them. During his reign the Chinese pilgrim Xuanzang stayed at Nalanda for some time and left a clear account of the subjects studied there and of the general features of the community. Yijing, another Chinese pilgrim a generation later, also provided a minute account of the life of the monks. Nalanda continued to flourish as a centre of learning under the Pala dynasty (8th–12th centuries), and it became a centre of religious sculpture in stone and bronze. Nalanda was probably sacked during Muslim raids in Bihar (c. 1200) and never recovered.
+<br><br>
+According to pilgrims’ accounts, from Gupta times the monasteries of Nalanda were surrounded by a high wall. The excavations revealed a row of 10 monasteries of the traditional Indian design—oblong brick structures with cells opening onto four sides of a courtyard, with a main entrance on one side and a shrine facing the entrance across the courtyard. In front of the monasteries stood a row of larger shrines, or stupas, in brick and plaster. The entire complex is referred to on seals discovered there as Mahavihara (“Great Monastery”). A museum at Nalanda houses many of the treasures found in the excavations. In 2016 the ruins were designated a UNESCO World Heritage site.
+</p>
+
+<h2>Architecture</h2>
+<p>
+The ruins of Nalanda Mahavihara show a well-planned campus with monasteries (viharas), temples, 
+lecture halls, and libraries. The structures were made of red bricks and featured beautiful 
+courtyards, stairways, and sculptures reflecting ancient Indian architecture.
+</p>
+
+<h2>Importance</h2>
+<p>
+Nalanda Mahavihara is a symbol of India’s rich educational heritage. It represents the early 
+development of organized learning systems and international education. Today, it stands as an 
+important archaeological site and a source of inspiration for modern education systems.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Bihar, India<br>
+<b>Famous For:</b> Ancient University<br>
+<b>UNESCO Year:</b> 2016<br>
+<b>Type:</b> Cultural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Archaeological Site of Nalanda Mahavihara</h3>
+        <span class="coords-badge">25.1357° N, 85.4439° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Archaeological Site of Nalanda Mahavihara" 
+         data-lat="25.1357" 
+         data-lng="85.4439" 
+         data-location="Nalanda, Bihar" 
+         data-slug="nalandamahavihar"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Nalanda, Bihar</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=25.1357,85.4439" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=nalandamahavihar" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+<div class="container">
+    <div class="gallery">
+        <h2>Photo Gallery</h2>
+        <div class="gallery-grid">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1502_0010-1200-630-20160616154106-q70.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1502_0001-360-360-20160616154100.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1502_0002-360-360-20160616154101.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1502_0003-360-360-20160616154101.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1502_0004-360-360-20160616154102.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1502_0005-360-360-20160616154103.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1502_0006-360-360-20160616154103.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1502_0007-360-360-20160616154104.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1502_0008-360-360-20160616154104.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1502_0009-360-360-20160616154105.webp" referrerpolicy="no-referrer">
+        </div>
+    </div>
+</div>
+
+</div>
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

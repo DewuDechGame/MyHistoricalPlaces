@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khangchendzonga National Park</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Khangchendzonga National Park</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_1513_0001-1200-630-20160616155229-q70.webp" alt="Khangchendzonga National Park" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+Khangchendzonga National Park is located in Sikkim, India, and is named after Mount Khangchendzonga, 
+the third highest mountain in the world. It is known for its stunning landscapes, glaciers, and rich biodiversity.
+</p>
+
+<h2>History</h2>
+<p>
+Khangchendzonga National Park, located in Sikkim, is a unique UNESCO site known for its combined natural and cultural significance. It includes diverse landscapes ranging from forests and valleys to glaciers and high Himalayan peaks, including Mount Khangchendzonga, the world’s third highest mountain.
+<br><br>
+The park has an extraordinary altitude range (about 1,220 m to 8,586 m), supporting a wide variety of ecosystems from subtropical forests to alpine zones. It lies in the Himalayan biodiversity hotspot and is home to rare species like the Snow Leopard, Red Panda, and many endemic plants.
+<br><br>
+Apart from its natural beauty, the site is deeply sacred. Local communities, especially the Lepchas and Buddhists, consider the region a holy land (beyul), and many mountains, lakes, and forests are worshipped. These beliefs form an important part of Sikkim’s cultural identity.
+</p>
+<h3>Significance</h3>
+<p>
+Khangchendzonga National Park is important for its rich biodiversity, stunning landscapes, and strong spiritual traditions, making it one of the few mixed (natural + cultural) World Heritage Sites in India.
+</p>
+
+<h2>Features</h2>
+<p>
+The park includes mountains, valleys, rivers, glaciers, and forests. 
+It is home to rare species like the snow leopard, red panda, and Himalayan black bear.
+<br><br>
+The region is also considered sacred by local communities and is linked to traditional beliefs and legends.
+</p>
+
+<h2>Importance</h2>
+<p>
+Khangchendzonga National Park is important for conserving biodiversity and preserving cultural traditions. 
+It is a major attraction for trekkers, nature lovers, and researchers.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Sikkim, India<br>
+<b>Famous For:</b> Mountains, Glaciers, Biodiversity<br>
+<b>UNESCO Year:</b> 2016<br>
+<b>Type:</b> Mixed Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Khangchendzonga National Park</h3>
+        <span class="coords-badge">27.6667° N, 88.3333° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Khangchendzonga National Park" 
+         data-lat="27.6667" 
+         data-lng="88.3333" 
+         data-location="Sikkim" 
+         data-slug="khangehendzonga"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Sikkim</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=27.6667,88.3333" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=khangehendzonga" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1513_0001-1200-630-20160616155229-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1513_0002-360-360-20160616155230.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1513_0003-360-360-20160616155231.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1513_0004-360-360-20160616155231.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1513_0005-360-360-20160616155232.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1513_0006-360-360-20160616155233.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1513_0007-360-360-20160616155233.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1513_0008-360-360-20160616155234.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1513_0009-360-360-20160616155235.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1513_0010-360-360-20161019170859.webp" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

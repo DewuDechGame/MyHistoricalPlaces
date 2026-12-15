@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dholavira Harappan City</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Dholavira Harappan City</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_1645_0008-1200-630-20230214173649-q70.webp" alt="Dholavira Harappan City" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+Dholavira is an ancient Harappan city located in the Kutch district of Gujarat, India. 
+It is one of the most important archaeological sites of the Indus Valley Civilization 
+and shows advanced urban planning and water management systems.
+</p>
+
+<h2>History</h2>
+<p>
+Dholavira, located on Khadir Island in Gujarat, is one of the best-preserved cities of the Harappan Civilization. It was occupied between 3000–1500 BCE and is among the largest Harappan sites.
+<br><br>
+The city was well-planned with three main parts: the citadel (castle), middle town, and lower town, showing a structured and stratified society. It also had a large cemetery with unique burial practices.
+<br><br>
+A key feature of Dholavira is its advanced water management system, including reservoirs and channels, which helped people survive in the dry region. The city was built using stone and shows excellent urban planning and construction techniques.
+<br><br>    
+Archaeological findings such as beads, pottery, copper, and jewelry indicate high levels of craftsmanship and trade with regions like Mesopotamia and Oman.
+<br><br>
+<h3>Significance</h3>
+<p>
+Dholavira is an outstanding example of early urban planning, technology, and social organization in the Harappan Civilization. It reflects the rise, development, and decline of one of the world’s earliest civilizations.
+</p>
+</p>
+
+<h2>Architecture</h2>
+<p>
+Dholavira is known for its well-planned city layout, including reservoirs, drainage systems, 
+and strong fortifications. The use of stone architecture and advanced water conservation 
+techniques makes it unique among Harappan sites.
+</p>
+
+<h2>Importance</h2>
+<p>
+Dholavira provides valuable insights into the Indus Valley Civilization and ancient urban life. 
+It shows how early humans managed water, planned cities, and developed sustainable living systems.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Gujarat, India<br>
+<b>Famous For:</b> Indus Valley Civilization City<br>
+<b>UNESCO Year:</b> 2021<br>
+<b>Type:</b> Cultural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Dholavira: a Harappan City</h3>
+        <span class="coords-badge">23.8864° N, 70.2136° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Dholavira: a Harappan City" 
+         data-lat="23.8864" 
+         data-lng="70.2136" 
+         data-location="Kutch, Gujarat" 
+         data-slug="dholavira"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Kutch, Gujarat</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=23.8864,70.2136" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=dholavira" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div> <!-- flex closed -->
+
+<!-- GALLERY BELOW -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1645_0008-1200-630-20230214173649-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1645_0001-360-360-20230214173647.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1645_0002-360-360-20210604110649.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1645_0003-360-360-20210604110651.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1645_0004-360-360-20210604110653.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1645_0005-360-360-20210604110654.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1645_0006-360-360-20210604110656.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1645_0007-360-360-20210604110658.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1645_0009-360-360-20210604110701.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1645_0010-360-360-20210604110703.webp" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

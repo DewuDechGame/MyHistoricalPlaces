@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jaipur City</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Jaipur City</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_1605_0013-1200-630-20221005171943-q70.webp" alt="Jaipur City" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+Jaipur, the capital of Rajasthan, is known as the “Pink City” of India. 
+It is famous for its planned layout, historical buildings, and vibrant culture.
+</p>
+
+<h2>History</h2>
+<p>
+The Jaipur City, located in Rajasthan, was founded in 1727 by Sawai Jai Singh II. Unlike older cities built in hilly areas, Jaipur was planned on a plain using a grid pattern inspired by Vastu Shastra (traditional Hindu architecture).
+<br><br>
+The city is divided into rectangular sectors called chowkris, with wide streets crossing at right angles and large public squares known as chaupars. The main streets are lined with markets, shops, temples, and houses with uniform facades, reflecting careful urban planning.
+<br><br>
+Jaipur combines Hindu, Mughal, and Western planning ideas, making it a unique example of cultural exchange. It was designed as a commercial city, and its traditional markets, crafts, and trade activities continue even today.
+<br><br>
+Important landmarks include the City Palace, Jantar Mantar, and Hawa Mahal.
+</p>
+<h3>Significance</h3>
+<p>
+Jaipur is an outstanding example of planned urban design in India, showcasing scientific planning, cultural fusion, and living traditions of trade and craftsmanship.
+</p>
+
+<h2>Architecture</h2>
+<p>
+Jaipur is known for its grid-based city planning with wide streets and organized markets. 
+The buildings are made of pink sandstone and feature beautiful designs.
+<br><br>
+Famous landmarks include Hawa Mahal, City Palace, and Jantar Mantar.
+</p>
+
+<h2>Importance</h2>
+<p>
+Jaipur represents a perfect blend of traditional Indian architecture and modern urban planning. 
+It is a major tourist destination and an important cultural center of India.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Rajasthan, India<br>
+<b>Famous For:</b> Planned City and Pink Architecture<br>
+<b>UNESCO Year:</b> 2019<br>
+<b>Type:</b> Cultural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Jaipur City</h3>
+        <span class="coords-badge">26.9124° N, 75.7873° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Jaipur City" 
+         data-lat="26.9124" 
+         data-lng="75.7873" 
+         data-location="Jaipur, Rajasthan" 
+         data-slug="jaipur"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Jaipur, Rajasthan</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=26.9124,75.7873" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=jaipur" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1605_0013-1200-630-20221005171943-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1605_0008-360-360-20221003174008.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1605_0017-360-360-20211208141706.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1605_0018-360-360-20221003170655.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1605_0001-360-360-20190506120459.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1605_0009-360-360-20190506142617.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1605_0012-360-360-20190506142351.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1605_0015-360-360-20190506120713.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1605_0016-360-360-20190506120632.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1605_0013-1200-630-20221005171943-q70.webp" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

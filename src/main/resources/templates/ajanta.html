@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ajanta Caves</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Ajanta Caves</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_0242_0001-1200-630-20151105103730-q70.webp" alt="Ajanta Caves" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+The Ajanta Caves are a group of rock-cut caves located in Maharashtra, India. 
+They are famous for their beautiful paintings and sculptures that depict the life 
+and teachings of Lord Buddha.
+</p>
+
+<h2>History</h2>
+<p>
+TThe Ajanta Caves, located in Maharashtra, are a group of 30 rock-cut Buddhist caves carved into a cliff above the Waghora River. They were developed in two phases: the early phase (2nd–1st century BCE) under the Satavahanas and the later phase (5th–6th century CE) under the Vakatakas.
+<br><br>
+The caves include chaityagrihas (prayer halls) and viharas (monasteries). Early caves followed the Hinayana tradition, where Buddha was represented symbolically, while later caves of the Mahayana phase depict Buddha in human form with rich sculptures.
+<br><br>
+Ajanta is world-famous for its beautiful wall paintings and sculptures, showing scenes from the life of Buddha, Jataka tales, and ancient Indian society. These paintings are considered masterpieces of Buddhist art and were made using the tempera technique.
+</p>
+<h3>Significance</h3>
+<p>
+Ajanta Caves represent one of the finest achievements in rock-cut architecture and painting, reflecting the development of Buddhism, art, and culture in ancient India.
+</p>
+
+<h2>Architecture</h2>
+<p>
+The caves are carved into rock and include chaityas (prayer halls) and viharas (monasteries). 
+They are decorated with detailed paintings and sculptures.
+<br><br>
+The murals at Ajanta are considered masterpieces of ancient Indian art and show scenes 
+from the Jataka tales and Buddhist traditions.
+</p>
+
+<h2>Importance</h2>
+<p>
+Ajanta Caves are important for understanding Buddhist art, religion, and culture in ancient India. 
+They are a major tourist attraction and a symbol of India’s artistic heritage.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Maharashtra, India<br>
+<b>Famous For:</b> Rock-cut caves and paintings<br>
+<b>UNESCO Year:</b> 1983<br>
+<b>Type:</b> Cultural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Ajanta Caves</h3>
+        <span class="coords-badge">20.5519° N, 75.7033° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Ajanta Caves" 
+         data-lat="20.5519" 
+         data-lng="75.7033" 
+         data-location="Chhatrapati Sambhajinagar, Maharashtra" 
+         data-slug="ajanta"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Chhatrapati Sambhajinagar, Maharashtra</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=20.5519,75.7033" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=ajanta" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0242_0001-1200-630-20151105103730-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0242_0002-360-360-20151105103731.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0242_0003-360-360-20151105103732.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0242_0004-360-360-20151105103732.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0242_0005-360-360-20151105103733.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0242_0006-360-360-20151105103733.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0242_0007-360-360-20151105103734.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0242_0008-360-360-20151105103735.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0242_0009-360-360-20151105103735.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0242_0001-1200-630-20151105103730-q70.webp" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

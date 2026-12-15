@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manas National Park</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Manas National Park</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_0338_0001-1200-630-20151104152958-q70.webp" alt="Manas National Park" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+Manas National Park is located in the state of Assam, India. It is a famous wildlife reserve
+known for its scenic beauty, biodiversity, and rare endangered species.
+</p>
+
+<h2>History</h2>
+<p>
+Manas National Park was established as national park 1990 and it was basically a game reserve since 1928 and promoted as Tiger reserve in 1974. Located in foothills of Himalayas and known for its luscious greenery and for flora and fauna. It is situated Baksa and Chirang districts of Assam near the north bank of the Brahmaputra. It is extended over an area of 500 sq. km. It was acknowledged as part of the Chirang-Ripu Elephant Reserve which serves as the global corridor for elephant movement between India and Bhutan.
+<br>
+<br>
+The park is a wildlife sanctuary with a focus on maintaining the veracity of the possessions as an innate area. It articulates the central part of a bigger national park, the borders of which are evidently demarcated and supervised.
+<br>
+<br>
+<h2>Popular Attractions of Manas National Park</h2>
+<p>
+<h3>Wildlife Break</h3> <p> - Manas National Park is one of the key wildlife attractions in India. Number of traveler from diverse part of the nation and world visit here every year to prevail the opportunity to sustain beauty of wildlife and explore the elegance of the natural territory. The ideal geography with a river and its wide-ranging grasslands winds throughout its complete length. Manas hold an escapade that you will enjoy most.</p>
+
+<h3>Elephant safaris</h3> <p> - Manas is not just about spotting one of the many bird watching zone but also famous for tiger view, river rafting, village tours. The park has also been demarcated as a significant bird region by the Birdlife International in turn to encourage the upkeep of endangered species.</p>
+
+<h2>Safaris can be booked in advance from the online website link given.</h2>
+<h3>Jeep Safari</h3>
+<p> - The other available options to see the national park is on booked jeep safari. Taking jeep safari ride in the jungles of Manas is peak structure of sightseeing. Open gypsy can accommodate six tourists at once at a time. It takes you to the unplugged part. The safari here will also bring you face to face with leopards, elephant, tiger and more than 20 species.</p>
+
+<h2>Best Time To Visit</h2>
+<p>
+Manas National Park can be visited throughout the year but when you need to pick best time then obviously months of February to October is best. The climate here during this time is comprehensive and grabbing the fauna in the park is maximum, during this time slots. No visit during monsoon season due to heavy rainfall. It is feasible to visit the place in summer but climate here during this time is harsh.
+</p>
+
+<h2>Importance</h2>
+<p>
+Manas National Park is home to several endangered species such as the Assam roofed turtle,
+golden langur, pygmy hog, and Bengal tiger. It plays a crucial role in wildlife conservation
+and eco-tourism in India.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Assam, India<br>
+<b>Famous For:</b> Biodiversity and rare species<br>
+<b>UNESCO Year:</b> 1985<br>
+<b>Type:</b> Natural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Manas Wildlife Sanctuary</h3>
+        <span class="coords-badge">26.7167° N, 91.0333° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Manas Wildlife Sanctuary" 
+         data-lat="26.7167" 
+         data-lng="91.0333" 
+         data-location="Assam" 
+         data-slug="manas"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Assam</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=26.7167,91.0333" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=manas" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+<div class="container">
+    <div class="gallery">
+        <h2>Photo Gallery</h2>
+        <div class="gallery-grid">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0338_0001-1200-630-20151104152958-q70.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0338_0002-360-360-20151104152959.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0338_0003-360-360-20151104153000.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0338_0004-360-360-20151104153000.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0338_0005-360-360-20151104153001.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0338_0014-360-360-20151104153002.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0338_0015-360-360-20151104153003.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0338_0016-360-360-20151104153003.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0338_0017-360-360-20151104153004.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0338_0018-360-360-20151104153005.webp" referrerpolicy="no-referrer">
+        </div>
+    </div>
+</div>
+
+</div>
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

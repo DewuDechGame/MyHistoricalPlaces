@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Santiniketan</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Santiniketan</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_1375_0001-1200-630-20250507162324-q70.webp" alt="Santiniketan" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+Santiniketan is a cultural and educational center located in West Bengal, India. 
+It is known for its unique approach to education and its connection to Indian art and culture.
+</p>
+
+<h2>History</h2>
+<p>
+Santiniketan is a unique cultural and educational centre in West Bengal, founded in 1901 by Rabindranath Tagore.
+<br><br>
+It was created as a residential school based on ancient Indian traditions, where learning happens in harmony with nature—often in open-air classrooms under trees. Later, it became Visva Bharati University (1921), reflecting Tagore’s idea of a “world university” promoting unity beyond cultural and religious boundaries.
+<br><br>
+Santiniketan has been a hub for artists, writers, musicians, and intellectuals, fostering
+</p>
+<p>
+Key Features
+<br>
+Combines education, art, music, and nature
+<br>
+Influenced by Indian, Asian, and global traditions
+<br>
+Includes important areas like Ashram, Uttarayan, and Kala Bhavana
+<br>
+Known for festivals, cultural activities, and artistic innovation
+<br>
+</p>
+<p>
+Importance
+<br>
+Santiniketan represents a new model of education and cultural exchange, blending tradition with modern ideas. It played a major role in shaping Indian art, literature, and intellectual thought in the 20th century.
+</p>
+
+<h2>Features</h2>
+<p>
+The campus is known for its open-air classrooms, artistic environment, and cultural activities. 
+It promotes learning through nature, art, music, and literature.
+<br><br>
+It also hosts festivals and events that celebrate Indian traditions and creativity.
+</p>
+
+<h2>Importance</h2>
+<p>
+Santiniketan represents a unique model of education and cultural exchange. 
+It has played an important role in shaping modern Indian art and thought.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> West Bengal, India<br>
+<b>Famous For:</b> Education and Cultural Heritage<br>
+<b>UNESCO Year:</b> 2023<br>
+<b>Type:</b> Cultural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Santiniketan</h3>
+        <span class="coords-badge">23.6784° N, 87.6897° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Santiniketan" 
+         data-lat="23.6784" 
+         data-lng="87.6897" 
+         data-location="Birbhum, West Bengal" 
+         data-slug="santiniketan"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Birbhum, West Bengal</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=23.6784,87.6897" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=santiniketan" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1375_0001-1200-630-20250507162324-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1375_0002-360-360-20250507162325.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1375_0003-360-360-20250507162326.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1375_0004-360-360-20250507162326.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1375_0005-360-360-20250507162327.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1375_0006-360-360-20250507162327.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1375_0007-360-360-20250507162328.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1375_0009-360-360-20250507162329.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1375_0010-360-360-20250507162330.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1375_0011-360-360-20250507162330.webp" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

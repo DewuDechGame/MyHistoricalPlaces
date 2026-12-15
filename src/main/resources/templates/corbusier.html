@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Architectural Work of Le Corbusier</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Architectural Work of Le Corbusier</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_1321_0036-1200-630-20221003172203-q70.webp" alt="Le Corbusier Architecture" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+The Architectural Work of Le Corbusier is a collection of 17 sites across 7 countries,
+showcasing the innovative ideas of the famous architect Le Corbusier. In India, this
+includes major buildings in Chandigarh, which reflect modern urban planning and design.
+</p>
+
+<h2>History</h2>
+<p>
+Charles-Edouard Jeanneret, popularly known as Le Corbusier, was a famous architect, urban planner, and painter born in Switzerland in 1887. He was a self-taught architect whose work influenced many countries, including India.
+<br><br>
+He was invited to India by Prime Minister Jawaharlal Nehru to design the city of Chandigarh, where he became the main planner. His work marked the beginning of modern architecture in India.
+<br><br>
+Le Corbusier introduced a new style using simple geometric shapes, exposed concrete, and minimal decoration. His buildings focused on functionality, light, space, and ventilation rather than traditional richness.
+<br><br>
+He also used features like sunshades (brise-soleil), large windows, and open spaces to adapt buildings to the Indian climate. His designs included famous structures like the High Court, Assembly, and Mill Owners’ Building.
+<br><br>
+His work greatly influenced Indian architecture by promoting modern, simple, and practical design.
+</p>
+
+<h2>Architecture</h2>
+<p>
+Le Corbusier’s architecture is known for its simplicity, geometric forms, and functionality.
+He promoted the idea of buildings as “machines for living.”
+His designs use raw concrete (brutalism), open spaces, and natural light effectively.
+</p>
+
+<h2>Importance</h2>
+<p>
+These architectural works represent a major contribution to the Modern Movement in architecture.
+They influenced urban planning and building design worldwide and continue to inspire architects today.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Multiple countries (India – Chandigarh)<br>
+<b>Famous For:</b> Modern Architecture<br>
+<b>UNESCO Year:</b> 2016<br>
+<b>Type:</b> Cultural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: The Architectural Work of Le Corbusier</h3>
+        <span class="coords-badge">30.7589° N, 76.8055° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="The Architectural Work of Le Corbusier" 
+         data-lat="30.7589" 
+         data-lng="76.8055" 
+         data-location="Chandigarh" 
+         data-slug="corbusier"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Chandigarh</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=30.7589,76.8055" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=corbusier" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+<div class="container">
+    <div class="gallery">
+        <h2>Photo Gallery</h2>
+        <div class="gallery-grid">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1321_0036-1200-630-20221003172203-q70.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1321_0001-360-360-20221003172202.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1321_0048-360-360-20241223131245.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1321_0002-360-360-20170801110641.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1321_0003-360-360-20170801110642.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1321_0004-360-360-20170801110644.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1321_0005-360-360-20170801110645.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1321_0006-360-360-20170801110646.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1321_0007-360-360-20170801110648.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_1321_0008-360-360-20170801110649.webp" referrerpolicy="no-referrer">
+        </div>
+    </div>
+</div>
+
+</div>
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

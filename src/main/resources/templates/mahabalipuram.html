@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Group of Monuments at Mahabalipuram</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Group of Monuments at Mahabalipuram</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_0249_0001-1200-630-20090918173439-q70.webp" alt="Mahabalipuram Monuments" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+The Group of Monuments at Mahabalipuram is located in Tamil Nadu, India. 
+It is famous for its rock-cut temples, cave sanctuaries, and sculptures created during ancient times.
+</p>
+
+<h2>History</h2>
+<p>
+The Group of Monuments at Mahabalipuram (Mamallapuram), located in Tamil Nadu, was built by the Pallava dynasty during the 7th–8th centuries CE. This site is famous for its rock-cut architecture and sculptural masterpieces created along the Coromandel Coast.
+<br><br>
+The monuments include mandapas (cave temples), rathas (monolithic chariot-shaped temples), rock-cut reliefs, and structural temples. The most famous sculpture is the “Descent of the Ganges”, a massive open-air relief depicting mythological scenes with remarkable detail and realism.
+<br><br>
+The Shore Temple is one of the earliest structural stone temples in South India, standing beside the sea and dedicated mainly to Lord Shiva. The Pancha Rathas show different temple designs carved from single rocks, reflecting architectural experimentation.
+</p>
+<h3>Significance</h3>
+<p>
+Mahabalipuram is important for its exceptional craftsmanship, early Dravidian architecture, and artistic innovation, representing the peak of Pallava art and influencing temple architecture across South and Southeast Asia.
+</p>
+
+<h2>Architecture</h2>
+<p>
+The monuments include rathas (chariot-shaped temples), mandapas (cave temples), and open-air rock reliefs. 
+The Shore Temple is one of the most famous structures.
+<br><br>
+The carvings depict scenes from Hindu mythology and show excellent craftsmanship.
+</p>
+
+<h2>Importance</h2>
+<p>
+Mahabalipuram represents early South Indian temple architecture and artistic excellence. 
+It attracts tourists and historians from all over the world.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Tamil Nadu, India<br>
+<b>Famous For:</b> Rock-cut Temples and Sculptures<br>
+<b>UNESCO Year:</b> 1984<br>
+<b>Type:</b> Cultural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Group of Monuments at Mahabalipuram</h3>
+        <span class="coords-badge">12.6172° N, 80.1927° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Group of Monuments at Mahabalipuram" 
+         data-lat="12.6172" 
+         data-lng="80.1927" 
+         data-location="Chengalpattu, Tamil Nadu" 
+         data-slug="mahabalipuram"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Chengalpattu, Tamil Nadu</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=12.6172,80.1927" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=mahabalipuram" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0249_0001-1200-630-20090918173439-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0249_0019-360-360-20161004160328.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0249_0020-360-360-20161004160329.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0249_0021-360-360-20161004160329.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0249_0022-360-360-20161004160330.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0249_0023-360-360-20161004160330.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0249_0024-360-360-20161004160331.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0249_0025-360-360-20161004160332.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0249_0026-360-360-20161004160332.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0249_0027-360-360-20161004160333.webp" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

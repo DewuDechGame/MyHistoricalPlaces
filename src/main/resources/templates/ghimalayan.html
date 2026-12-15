@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Great Himalayan National Park</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Great Himalayan National Park</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_1406_0008-1200-630-20231018172652-q70.webp" alt="Great Himalayan National Park" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+The Great Himalayan National Park is located in Himachal Pradesh, India. It is known for its 
+rich biodiversity, beautiful landscapes, and high mountain ecosystems. The park is home to 
+many rare and endangered species of plants and animals.
+</p>
+
+<h2>History</h2>
+<p>
+The Great Himalayan National Park Conservation Area (GHNPCA) is located in Himachal Pradesh in the western Himalayas. It covers about 90,540 hectares and includes high mountain peaks, alpine meadows, and dense forests.
+<br><br>
+The park is the source of important rivers like the Tirthan, Sainj, and Parvati, which support millions of people downstream. It lies in a biodiversity hotspot and contains around 25 types of forests with a rich variety of plants and animals.
+<br><br>
+GHNPCA is home to many rare and endangered species such as the Western Tragopan and Musk Deer. It includes hundreds of plant species and a wide range of birds, mammals, reptiles, and insects.
+</p>
+<h3>Significance</h3>
+<p>
+This park is important for biodiversity conservation, protecting unique Himalayan ecosystems and wildlife. Its large size and natural conditions help maintain ecological balance and support endangered species.
+</p>
+
+<h2>Natural Features</h2>
+<p>
+The park includes forests, alpine meadows, glaciers, and rivers. It has a wide range of ecosystems 
+that support diverse wildlife and plant species. The natural beauty of the area attracts tourists 
+and nature lovers from around the world.
+</p>
+
+<h2>Importance</h2>
+<p>
+The park plays a vital role in conserving biodiversity and maintaining ecological balance. It also 
+supports scientific research and eco-tourism, helping to protect nature while benefiting local communities.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Himachal Pradesh, India<br>
+<b>Famous For:</b> Biodiversity and Wildlife<br>
+<b>UNESCO Year:</b> 2014<br>
+<b>Type:</b> Natural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Great Himalayan National Park</h3>
+        <span class="coords-badge">31.7558° N, 77.3411° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Great Himalayan National Park" 
+         data-lat="31.7558" 
+         data-lng="77.3411" 
+         data-location="Kullu, Himachal Pradesh" 
+         data-slug="ghimalayan"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Kullu, Himachal Pradesh</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=31.7558,77.3411" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=ghimalayan" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1406_0008-1200-630-20231018172652-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1406_0001-360-360-20130528163733.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1406_0002-360-360-20130528163756.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1406_0003-360-360-20140623201657.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1406_0005-360-360-20130528164002.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1406_0006-360-360-20130528164031.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1406_0007-360-360-20130528164120.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1406_0008-1200-630-20231018172652-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1406_0001-360-360-20130528163733.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1406_0002-360-360-20130528163756.webp" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

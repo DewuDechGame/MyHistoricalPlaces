@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fatehpur Sikri</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Fatehpur Sikri</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_0255_0001-1200-630-20110920200713-q70.webp" alt="Fatehpur Sikri" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+Fatehpur Sikri is a historic city located near Agra in Uttar Pradesh, India. 
+It was once the capital of the Mughal Empire and is known for its well-preserved buildings.
+</p>
+
+<h2>History</h2>
+<p>
+Fatehpur Sikri is a historic city built by Akbar between 1571–1573 and served as the Mughal capital for about 10 years. Located in Uttar Pradesh, it is known as the “City of Victory”.
+<br><br>
+It was the first planned Mughal city, with well-organized roads, drainage systems, palaces, administrative buildings, and religious structures, all mainly built in red sandstone. Important buildings include Diwan-i-Am, Diwan-i-Khas, Panch Mahal, and Jodha Bai’s Palace, showing a blend of Indian and Persian architectural styles.
+<br><br>
+The religious centre is the Jama Masjid, which houses the tomb of Salim Chishti. The grand Buland Darwaza (40 m high) was built to celebrate Akbar’s victory in Gujarat and is one of the largest gateways in India.
+</p>
+<h3>Significance</h3>
+<p>
+Fatehpur Sikri is important as a planned Mughal capital, showcasing architectural brilliance and cultural fusion, and giving insight into the lifestyle and vision of Emperor Akbar.
+</p>
+
+<h2>Architecture</h2>
+<p>
+The city is built mainly of red sandstone and includes palaces, mosques, and public buildings. 
+Important structures include Buland Darwaza, Jama Masjid, and Panch Mahal.
+<br><br>
+It reflects a blend of Islamic, Persian, and Indian architectural styles.
+</p>
+
+<h2>Importance</h2>
+<p>
+Fatehpur Sikri represents the vision and architectural excellence of the Mughal Empire. 
+It is one of the best-preserved examples of a planned Mughal city.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Uttar Pradesh, India<br>
+<b>Famous For:</b> Mughal Architecture and Historic City<br>
+<b>UNESCO Year:</b> 1986<br>
+<b>Type:</b> Cultural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Fatehpur Sikri</h3>
+        <span class="coords-badge">27.0945° N, 77.6679° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Fatehpur Sikri" 
+         data-lat="27.0945" 
+         data-lng="77.6679" 
+         data-location="Agra District, Uttar Pradesh" 
+         data-slug="fatepur"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Agra District, Uttar Pradesh</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=27.0945,77.6679" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=fatepur" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0255_0001-1200-630-20110920200713-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0255_0002-360-360-20110920200714.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0255_0003-360-360-20110920200715.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0255_0004-360-360-20090218114106.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0255_0005-360-360-20110920200717.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0255_0006-360-360-20090218114151.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0255_0007-360-360-20151104152536.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0255_0008-360-360-20151104152536.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0255_0009-360-360-20151104152537.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0255_0010-360-360-20151104152538.webp" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

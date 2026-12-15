@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agra Fort</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Agra Fort</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_0251_0010-1200-630-20240807180746-q70.webp" alt="Agra Fort" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+Agra Fort is a historic fort located in Agra, Uttar Pradesh, India. 
+It is one of the most important Mughal forts and a symbol of power and strength.
+</p>
+
+<h2>History</h2>
+<p>
+The Agra Fort, located in Uttar Pradesh, is a massive Mughal fortress built mainly by Akbar in 1565. It served as the main residence and military stronghold of the Mughal emperors before the capital shifted to Delhi.
+<br><br>
+The fort is built of red sandstone and enclosed by high defensive walls. Inside, it contains several important structures like Jahangiri Mahal, Diwan-i-Aam (Hall of Public Audience), and Diwan-i-Khas (Hall of Private Audience). Later, Shah Jahan added beautiful white marble palaces, blending strength with elegance.
+<br><br>
+The fort is also historically important because Shah Jahan was imprisoned here by his son Aurangzeb, and he spent his final years looking at the Taj Mahal from the fort.
+</p>
+<h3>Significance</h3>
+<p>
+Agra Fort is important for its blend of military architecture and royal Mughal palaces, and it reflects the power, wealth, and lifestyle of the Mughal Empire.
+</p>
+
+<h2>Architecture</h2>
+<p>
+The fort is made of red sandstone and features massive walls, gates, palaces, and gardens. 
+Inside the fort are beautiful structures like Diwan-i-Am, Diwan-i-Khas, and Jahangir Mahal.
+<br><br>
+It combines Islamic and Persian architectural styles with Indian elements.
+</p>
+
+<h2>Importance</h2>
+<p>
+Agra Fort represents the rich history and architectural excellence of the Mughal Empire. 
+It is a major tourist attraction and closely linked with the Taj Mahal.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Agra, Uttar Pradesh, India<br>
+<b>Famous For:</b> Mughal Fort Architecture<br>
+<b>UNESCO Year:</b> 1983<br>
+<b>Type:</b> Cultural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Agra Fort</h3>
+        <span class="coords-badge">27.1795° N, 78.0211° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Agra Fort" 
+         data-lat="27.1795" 
+         data-lng="78.0211" 
+         data-location="Agra, Uttar Pradesh" 
+         data-slug="agrafort"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Agra, Uttar Pradesh</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=27.1795,78.0211" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=agrafort" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0251_0010-1200-630-20240807180746-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0251_0018-360-360-20240807180747.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0251_0001-360-360-20110920200557.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0251_0002-360-360-20110920200559.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0251_0003-360-360-20110920200600.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0251_0004-360-360-20110920200601.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0251_0005-360-360-20090218122400.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0251_0006-360-360-20090218122421.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0251_0009-360-360-20151105103433.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0251_0011-360-360-20151105103435.webp" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

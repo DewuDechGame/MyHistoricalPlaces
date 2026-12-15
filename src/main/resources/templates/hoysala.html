@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sacred Ensembles of the Hoysala</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Sacred Ensembles of the Hoysala</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_1670_0003-1200-630-20220504115040-q70.webp" alt="Hoysala Temples" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+The Sacred Ensembles of the Hoysala are a group of beautiful temples located in Karnataka, India. 
+These temples are known for their detailed carvings, unique architecture, and artistic excellence.
+</p>
+
+<h2>History</h2>
+<p>
+<h3>Historical Background</h3>
+The Sacred Ensembles of the Hoysalas consist of three famous temple complexes in Karnataka:
+<br><br>
+Chennakeshava Temple (Belur)
+<br>
+Hoysaleswara Temple (Halebidu)
+<br>
+Keshava Temple (Somanathapura)
+<br><br>
+These temples were built in the 12th–13th centuries and represent the unique Hoysala style of architecture.
+<br><br>
+The temples are known for their star-shaped (stellate) design, detailed stone carvings, and sculptures covering the entire surface. They include decorative friezes, mythological scenes, and the famous Sala legend. A raised platform allows circumambulation around the temple.
+<br><br>
+Hoysala architecture combined earlier temple styles with new ideas, creating a distinct identity. The fine craftsmanship and artist signatures show the high skill and importance of artisans.
+</p>
+<h3>Significance</h3>
+<p>
+These temples are masterpieces of Hindu temple architecture, showing artistic excellence, innovation, and cultural development during the Hoysala period.
+</p>
+
+<h2>Architecture</h2>
+<p>
+Hoysala temples are famous for their star-shaped platforms, detailed stone carvings, and sculptures. 
+They are built using soapstone, which allowed artists to create intricate designs.
+<br><br>
+The walls are covered with carvings of gods, dancers, animals, and scenes from epics like the Ramayana and Mahabharata.
+</p>
+
+<h2>Importance</h2>
+<p>
+These temples represent the artistic and cultural achievements of the Hoysala Empire. 
+They are an important part of India’s heritage and attract visitors and researchers from around the world.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Karnataka, India<br>
+<b>Famous For:</b> Temple Architecture and Stone Carvings<br>
+<b>UNESCO Year:</b> 2023<br>
+<b>Type:</b> Cultural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Sacred Ensembles of the Hoysalas</h3>
+        <span class="coords-badge">13.1622° N, 75.8596° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Sacred Ensembles of the Hoysalas" 
+         data-lat="13.1622" 
+         data-lng="75.8596" 
+         data-location="Belur, Halebidu & Somanathapura, Karnataka" 
+         data-slug="hoysala"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Belur, Halebidu & Somanathapura, Karnataka</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=13.1622,75.8596" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=hoysala" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1670_0003-1200-630-20220504115040-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1670_0001-360-360-20220504114634.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1670_0002-360-360-20220504114850.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1670_0004-360-360-20220504115328.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1670_0005-360-360-20220504115531.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1670_0006-360-360-20220504115647.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1670_0007-360-360-20220504115900.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1670_0008-360-360-20220504120110.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1670_0009-360-360-20220504120320.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1670_0010-360-360-20220504120433.webp" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

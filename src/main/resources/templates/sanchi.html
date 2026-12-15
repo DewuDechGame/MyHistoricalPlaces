@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buddhist Monuments at Sanchi</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Buddhist Monuments at Sanchi</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_0524_0001-1200-630-20090918192408-q70.webp" alt="Sanchi Stupa" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+The Buddhist Monuments at Sanchi are located in Madhya Pradesh, India. 
+They are among the oldest stone structures in India and are famous for 
+their stupas, monasteries, temples, and pillars.
+</p>
+
+<h2>History</h2>
+<p>
+The Buddhist Monuments at Sanchi, located near Bhopal, are among the oldest and most important Buddhist sites in India, dating from the 3rd century BCE to the 12th century CE. Built on a hill, Sanchi includes stupas, temples, monasteries, and pillars.
+<br><br>
+The site was established by Emperor Ashoka, who built the famous Ashokan pillar and the original stupa. The Great Stupa (Stupa 1) is the most important structure, featuring a hemispherical dome, stone railings, and four beautifully carved gateways (toranas).
+<br><br>
+Sanchi is known for its aniconic art, where Buddha is represented through symbols like footprints, trees, and wheels instead of human form. The carvings on the gateways depict Jataka stories, animals, and scenes from Buddha’s life.
+<br><br>
+The site also contains Stupas 2 and 3, monasteries (viharas), and temples built by later dynasties like the Sunga and Gupta.
+</p>
+<h3>Significance</h3>
+<p>
+Sanchi is a masterpiece of early Buddhist architecture and art, showing the development of Buddhism and its artistic traditions over many centuries.
+</p>
+
+<h2>Architecture</h2>
+<p>
+The Great Stupa at Sanchi is the most famous structure, featuring a hemispherical dome, 
+a central pillar, and beautifully carved gateways (toranas).
+<br><br>
+The carvings depict scenes from the life of Buddha and Buddhist teachings, 
+showing excellent craftsmanship and storytelling.
+</p>
+
+<h2>Importance</h2>
+<p>
+Sanchi is an important site for understanding the history of Buddhism in India. 
+It reflects the spread of Buddhist culture, art, and architecture across the region.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Madhya Pradesh, India<br>
+<b>Famous For:</b> Stupas and Buddhist Monuments<br>
+<b>UNESCO Year:</b> 1989<br>
+<b>Type:</b> Cultural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Buddhist Monuments at Sanchi</h3>
+        <span class="coords-badge">23.4794° N, 77.7397° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Buddhist Monuments at Sanchi" 
+         data-lat="23.4794" 
+         data-lng="77.7397" 
+         data-location="Raisen, Madhya Pradesh" 
+         data-slug="sanchi"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Raisen, Madhya Pradesh</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=23.4794,77.7397" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=sanchi" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0524_0001-1200-630-20090918192408-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/36/155836-050-89E7AA9E/Great-Stupa-Sanchi-India.jpg" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/14/9514-050-FC6373B1/gateway-Great-Stupa-Sanchi-India-Madhya-Pradesh.jpg?w=400&h=300&c=crop" referrerpolicy="no-referrer">
+        <img src="https://images.pexels.com/photos/33267224/pexels-photo-33267224/free-photo-of-intricately-carved-ancient-indian-monument.jpeg?cs=tinysrgb&dpr=1&w=500" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0524_0001-1200-630-20090918192408-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/36/155836-050-89E7AA9E/Great-Stupa-Sanchi-India.jpg" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/14/9514-050-FC6373B1/gateway-Great-Stupa-Sanchi-India-Madhya-Pradesh.jpg?w=400&h=300&c=crop" referrerpolicy="no-referrer">
+        <img src="https://images.pexels.com/photos/33267224/pexels-photo-33267224/free-photo-of-intricately-carved-ancient-indian-monument.jpeg?cs=tinysrgb&dpr=1&w=500" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0524_0001-1200-630-20090918192408-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/36/155836-050-89E7AA9E/Great-Stupa-Sanchi-India.jpg" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Champaner-Pavagadh Archaeological Park</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Champaner-Pavagadh Archaeological Park</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_1101_0001-1200-630-20151105103807-q70.webp" alt="Champaner Pavagadh" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+Champaner-Pavagadh Archaeological Park is located in Gujarat, India. It is a UNESCO World Heritage Site 
+known for its historical, religious, and architectural importance. The site includes ancient temples, 
+forts, mosques, and stepwells, showing a blend of Hindu and Islamic culture.
+</p>
+
+<h2>History</h2>
+<p>
+Champaner is located at a distance of 50 km from Baroda and at the foothill of the Pavagadh hill in Gujarat. The Pavagadh hill composed of reddish-yellow coloured stone formation is one of the oldest rock formations in India. The hill rises to a height of nearly 800 m from the mean sea level.
+<br><br>
+Pavagadh hill was a famous Hindu fortress under the Solanki kings of Gujarat followed by Khichi Chauhans. In 1484, Sultan Mahmud Begarah took possession of the fort and renamed it Muhammadabad. These monuments are located on the Mauliya plateau, which is situated on the hill. The earliest temple datable to 10th – 11th century is dedicated to Lakulisa of which only gudhamandapa and antarala is extant. Other temples belong to Hindu and Jaina sects and are datable to circa 13th – 15th centuries A.D. All the temples are of the Nagara style having garbhagriha, mandapa and an entrance porch.
+<br><br>
+The historical monuments at Champaner consist of a series of fortifications, some of which originate on the hill top and end on the plains. The fortification is consisted of massive sandstones with intermediate bastions with beautiful balconies. Out of the massive ruins, five mosques are still in good condition. The most important among them is the Jama Masjid which is located 50 east of the royal enclosure. The structures represent a perfect blend of Hindu-Moslem architecture, mainly in the Great Mosque (Jami Masjid), which was a model for later mosque architecture in India. This special style comes from the significant period of regional sultanates.
+<br><br>
+The Champaner-Pavagadh Archaeological Park with its ancient Hindu and Jaina architecture, temples and special water retaining installations together with its religious, military and agricultural structures, dating back to the regional Capital City built by Mehmud Begda in the 16th century, represents cultures which have disappeared.
+</p>
+
+<h2>Architecture</h2>
+<p>
+The architecture of Champaner reflects a unique blend of Hindu and Islamic styles. The monuments include 
+temples, mosques, stepwells, and fortifications built with detailed carvings and strong stone structures.
+</p>
+
+<h2>Importance</h2>
+<p>
+The site is important for understanding medieval Indian history and cultural integration. It is also a 
+major tourist attraction and an example of heritage conservation.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Gujarat, India<br>
+<b>Famous For:</b> Temples, Mosques, Forts<br>
+<b>UNESCO Year:</b> 2004<br>
+<b>Type:</b> Cultural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Champaner-Pavagadh Archaeological Park</h3>
+        <span class="coords-badge">22.4844° N, 73.5358° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Champaner-Pavagadh Archaeological Park" 
+         data-lat="22.4844" 
+         data-lng="73.5358" 
+         data-location="Panchmahal, Gujarat" 
+         data-slug="champaner"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Panchmahal, Gujarat</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=22.4844,73.5358" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=champaner" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1101_0001-1200-630-20151105103807-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/99/173799-004-20D29075.jpg" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1101_0001-1200-630-20151105103807-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/99/173799-004-20D29075.jpg" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1101_0001-1200-630-20151105103807-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/99/173799-004-20D29075.jpg" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1101_0001-1200-630-20151105103807-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/99/173799-004-20D29075.jpg" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1101_0001-1200-630-20151105103807-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/99/173799-004-20D29075.jpg" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

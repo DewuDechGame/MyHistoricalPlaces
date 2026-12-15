@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Konark Sun Temple</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Konark Sun Temple</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_0246_0003-1200-630-20140224103928-q70.webp" alt="Konark Sun Temple" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+The Konark Sun Temple is a famous temple located in Odisha, India. 
+It is dedicated to the Sun God (Surya) and is known for its unique design in the shape of a giant chariot.
+</p>
+
+<h2>History</h2>
+<p>
+The Sun Temple at Konark, located in Odisha on the Bay of Bengal coast, was built in the 13th century by King Narasimhadeva I of the Ganga dynasty. It is designed as a giant chariot of the Sun God (Surya), with 24 beautifully carved stone wheels and seven horses symbolizing the movement of the sun across the sky.
+<br><br>
+The temple represents the peak of Kalinga architecture, with grand scale, perfect proportions, and rich sculptural decoration. The main structures include the jagamohana (assembly hall), natmandir (dance hall), and the main sanctum (now partially ruined).
+<br><br>
+The walls are covered with detailed carvings depicting gods, dancers, musicians, animals, and scenes of daily life, reflecting the culture and beliefs of that time.
+</p>
+<h3>Significance</h3>
+<p>
+The Sun Temple is a masterpiece of Indian architecture and art, symbolizing the worship of the Sun God and showcasing the artistic excellence and cultural richness of 13th-century India.
+</p>
+
+<h2>Architecture</h2>
+<p>
+The temple is designed as a massive stone chariot with 24 wheels and is pulled by seven horses. 
+Each wheel is beautifully carved and represents time.
+<br><br>
+The walls of the temple are decorated with detailed carvings of gods, animals, dancers, and daily life scenes, 
+showing the artistic excellence of that period.
+</p>
+
+<h2>Importance</h2>
+<p>
+The Konark Sun Temple is an important symbol of India’s architectural brilliance and cultural heritage. 
+It attracts tourists from around the world and represents devotion to the Sun God.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Odisha, India<br>
+<b>Famous For:</b> Sun Temple and Chariot Architecture<br>
+<b>UNESCO Year:</b> 1984<br>
+<b>Type:</b> Cultural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Sun Temple, Konarak</h3>
+        <span class="coords-badge">19.8876° N, 86.0945° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Sun Temple, Konarak" 
+         data-lat="19.8876" 
+         data-lng="86.0945" 
+         data-location="Puri, Odisha" 
+         data-slug="konark"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Puri, Odisha</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=19.8876,86.0945" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=konark" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0246_0003-1200-630-20140224103928-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0246_0004-360-360-20131015122424.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0246_0005-360-360-20131015122450.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0246_0006-360-360-20131015122512.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0246_0007-360-360-20131015122544.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0246_0008-360-360-20131015122605.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0246_0009-360-360-20150602110909.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0246_0010-360-360-20150602110910.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0246_0011-360-360-20150602110910.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0246_0012-360-360-20150602110911.webp" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ellora Caves</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Ellora Caves</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_0243_0001-1200-630-20151104152442-q70.webp" alt="Ellora Caves" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+The Ellora Caves are a group of rock-cut caves located in Maharashtra, India. 
+They are famous for representing three religions: Buddhism, Hinduism, and Jainism, 
+showing harmony and coexistence.
+</p>
+
+<h2>History</h2>
+<p>
+The Ellora Caves, located near Aurangabad, are a group of 34 rock-cut caves carved into basalt cliffs over a 2 km stretch. Built between the 6th and 12th centuries CE, they represent a unique blend of Buddhist, Hindu (Brahmanical), and Jain monuments.
+<br><br>
+<p>
+<h3>The caves are divided into three groups:</h3>
+<br>
+<strong>Buddhist caves (1–12)</strong> – monasteries and prayer halls
+<br><br>
+<strong>Hindu caves (13–29)</strong> – include the famous Kailasa Temple (Cave 16)
+<br><br>
+<strong>Jain caves (30–34)</strong> – known for fine and delicate carvings
+</p>
+<p>
+The Kailasa Temple is the most remarkable structure, carved from a single rock, showcasing extraordinary engineering and detailed sculptures, including scenes like Ravana lifting Mount Kailasa.
+</p>
+
+<p>
+Ellora reflects advanced rock-cut architecture, sculpture, and painting, along with the spirit of religious tolerance, as three religions coexisted at one site.
+</p>
+</p>
+<h3>Significance</h3>
+<p>
+Ellora Caves are a masterpiece of Indian art and engineering, illustrating the cultural harmony, creativity, and technological excellence of ancient India.
+</p>
+
+<h2>Architecture</h2>
+<p>
+Ellora consists of 34 caves carved into rock. These include Buddhist caves (1–12), 
+Hindu caves (13–29), and Jain caves (30–34).
+<br><br>
+The most famous structure is the Kailasa Temple (Cave 16), which is carved from a single rock 
+and is considered a masterpiece of Indian architecture.
+</p>
+
+<h2>Importance</h2>
+<p>
+Ellora Caves are important for understanding religious harmony and artistic achievement in India. 
+They are a major tourist attraction and a symbol of India’s rich cultural heritage.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Maharashtra, India<br>
+<b>Famous For:</b> Rock-cut temples of three religions<br>
+<b>UNESCO Year:</b> 1983<br>
+<b>Type:</b> Cultural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Ellora Caves</h3>
+        <span class="coords-badge">20.0268° N, 75.1792° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Ellora Caves" 
+         data-lat="20.0268" 
+         data-lng="75.1792" 
+         data-location="Chhatrapati Sambhajinagar, Maharashtra" 
+         data-slug="ellora"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Chhatrapati Sambhajinagar, Maharashtra</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=20.0268,75.1792" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=ellora" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0243_0001-1200-630-20151104152442-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0243_0002-360-360-20151104152443.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0243_0003-360-360-20151104152444.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0243_0004-360-360-20151104152444.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0243_0005-360-360-20151104152445.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0243_0006-360-360-20151104152446.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0243_0007-360-360-20151104152446.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0243_0008-360-360-20151104152447.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0243_0001-1200-630-20151104152442-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0243_0002-360-360-20151104152443.webp" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

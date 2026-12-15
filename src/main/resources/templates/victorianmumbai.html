@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Victorian Gothic and Art Deco Ensembles of Mumbai</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Victorian Gothic and Art Deco Ensembles of Mumbai</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_1480_0015-1200-630-20231018162844-q70.webp" alt="Mumbai Architecture" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+The Victorian Gothic and Art Deco Ensembles of Mumbai are a collection of historic buildings 
+located in the city of Mumbai, India. These buildings showcase a unique combination of 
+19th-century Victorian Gothic architecture and 20th-century Art Deco style.
+</p>
+
+<h2>History</h2>
+<p>
+The Victorian Gothic and Art Deco Ensembles of Mumbai, located in Mumbai, represent two major phases of urban development during the 19th and 20th centuries. These buildings are mainly situated around the Oval Maidan and Marine Drive.
+<br><br>
+The Victorian Gothic buildings (19th century) include grand public structures like courts and universities, built in a Gothic Revival style blended with Indian features such as balconies and verandas suited to the climate.
+<br><br>
+The Art Deco buildings (early 20th century), especially along Marine Drive, include residential apartments and cinema halls. They combine modern Art Deco design with Indian elements, creating a unique style called Indo-Deco.
+<br><br>
+Together, these ensembles face each other across the Oval Maidan, showing the transformation of Mumbai into a modern city.
+</p>
+<h3>Significance</h3>
+<p>
+These buildings are outstanding examples of architectural and cultural exchange, reflecting Mumbai’s modernization, urban planning, and its growth as an important global city.
+</p>
+
+<h2>Architecture</h2>
+<p>
+The Victorian Gothic buildings feature pointed arches, high ceilings, towers, and detailed carvings. 
+In contrast, the Art Deco buildings are known for their clean lines, geometric patterns, and modern materials.
+<br><br>
+This combination creates a unique blend of traditional and modern architectural styles in one urban space.
+</p>
+
+<h2>Importance</h2>
+<p>
+These ensembles represent Mumbai’s historical and cultural development. They highlight the transition 
+from colonial architecture to modern urban design and are an important part of the city’s identity.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Mumbai, Maharashtra, India<br>
+<b>Famous For:</b> Gothic and Art Deco Architecture<br>
+<b>UNESCO Year:</b> 2018<br>
+<b>Type:</b> Cultural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Victorian Gothic and Art Deco Ensembles of Mumbai</h3>
+        <span class="coords-badge">18.9298° N, 72.8294° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Victorian Gothic and Art Deco Ensembles of Mumbai" 
+         data-lat="18.9298" 
+         data-lng="72.8294" 
+         data-location="Mumbai, Maharashtra" 
+         data-slug="victorianmumbai"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Mumbai, Maharashtra</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=18.9298,72.8294" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=victorianmumbai" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1480_0015-1200-630-20231018162844-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1480_0001-360-360-20231018162845.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1480_0002-360-360-20180222115124.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1480_0003-360-360-20180222115421.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1480_0004-360-360-20180222115621.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1480_0005-360-360-20180222115806.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1480_0006-360-360-20180222115926.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1480_0007-360-360-20180222120208.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1480_0008-360-360-20180222120612.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_1480_0009-360-360-20180222120742.webp" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

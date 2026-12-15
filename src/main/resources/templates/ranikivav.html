@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rani ki Vav</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Rani ki Vav</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_0922_0004-1200-630-20230214171746-q70.webp" alt="Rani ki Vav" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+Rani ki Vav is a famous stepwell located in Patan, Gujarat. It is known for its detailed carvings, 
+beautiful sculptures, and unique underground structure. It is considered one of the finest examples 
+of stepwell architecture in India.
+</p>
+
+<h2>History</h2>
+<p>
+Rani ki Vav, located in Patan, Gujarat, is a famous stepwell built in the 11th century as a memorial to a king. It is one of the finest examples of stepwell architecture in India.
+<br><br>
+The structure is designed like an inverted temple, symbolizing the importance of water. It has seven levels of stairs leading down to a deep well, with beautifully carved pillars and walls.
+<br><br>
+The stepwell is richly decorated with more than 500 main sculptures and many smaller ones, depicting gods, mythological stories, and daily life scenes. It reflects the Maru-Gurjara architectural style and excellent craftsmanship.
+<br><br>
+Rani ki Vav also shows advanced water management techniques used in ancient India to store and access groundwater.
+</p>
+<h3>Significance</h3>
+
+<p>
+It is an outstanding example of underground water architecture, combining engineering, art, and religious symbolism, and represents the peak of stepwell construction in India.
+</p>
+
+<h2>Architecture</h2>
+<p>
+Rani ki Vav is built in the form of an inverted temple and has multiple levels with beautifully 
+carved pillars and sculptures. The walls are decorated with images of gods, goddesses, and 
+mythological figures, especially Lord Vishnu.
+</p>
+
+<h2>Importance</h2>
+<p>
+It represents the importance of water management in ancient India and shows the artistic and 
+engineering skills of that time. It is also a major tourist attraction and a symbol of Gujarat’s heritage.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Patan, Gujarat<br>
+<b>Famous For:</b> Stepwell Architecture<br>
+<b>UNESCO Year:</b> 2014<br>
+<b>Type:</b> Cultural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Rani-ki-Vav (the Queen's Stepwell)</h3>
+        <span class="coords-badge">23.8589° N, 72.1017° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Rani-ki-Vav (the Queen's Stepwell)" 
+         data-lat="23.8589" 
+         data-lng="72.1017" 
+         data-location="Patan, Gujarat" 
+         data-slug="ranikivav"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Patan, Gujarat</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=23.8589,72.1017" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=ranikivav" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0922_0004-1200-630-20230214171746-q70.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0922_0002-360-360-20230214171743.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0922_0011-360-360-20230112110242.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0922_0001-360-360-20140606123128.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0922_0003-360-360-20140606123129.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0922_0005-360-360-20140606123131.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0922_0006-360-360-20140606123131.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0922_0007-360-360-20140606123132.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0922_0008-360-360-20140606123133.webp" referrerpolicy="no-referrer">
+        <img src="https://whc.unesco.org/uploads/thumbs/site_0922_0009-360-360-20140606123134.webp" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nanda Devi and Valley of Flowers National Parks</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Nanda Devi and Valley of Flowers National Parks</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://cdn.britannica.com/94/242894-004-82174228.jpg" alt="Nanda Devi National Park" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+Nanda Devi and Valley of Flowers National Parks are located in Uttarakhand, India. 
+These parks are known for their stunning Himalayan landscapes, rich biodiversity, and beautiful meadows of flowers.
+</p>
+
+<h2>History</h2>
+<p>
+The Nanda Devi National Park and Valley of Flowers National Park together form a UNESCO World Heritage Site in Uttarakhand. Located in the Himalayas, this area is known for its spectacular mountain landscapes and rich biodiversity.
+<br><br>
+Nanda Devi National Park surrounds the Nanda Devi, India’s second-highest mountain. It is a rugged, high-altitude wilderness with glaciers, deep valleys, and rare wildlife like the snow leopard, Himalayan musk deer, and bharal (blue sheep).
+<br><br>
+The nearby Valley of Flowers is famous for its seasonal blooms of alpine flowers, creating a colorful meadow during monsoon. It is home to many rare and endemic plants and attracts trekkers and nature lovers.
+</p>
+<h2>Significance</h2>
+<p>
+This site is important for its exceptional natural beauty, unique alpine ecosystems, and rare wildlife, making it one of the most important biodiversity regions in the Himalayas.
+</p>
+
+<h2>Natural Features</h2>
+<p>
+The parks include snow-covered mountains, glaciers, rivers, and alpine meadows. 
+The Valley of Flowers is famous for its colorful seasonal blooms.
+<br><br>
+The area is home to rare species like the snow leopard, Himalayan musk deer, and many unique plants.
+</p>
+
+<h2>Importance</h2>
+<p>
+These parks are important for biodiversity conservation and ecological balance. 
+They are also popular destinations for trekking and nature tourism.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Uttarakhand, India<br>
+<b>Famous For:</b> Himalayan Biodiversity and Flower Valleys<br>
+<b>UNESCO Year:</b> 1988 (extended in 2005)<br>
+<b>Type:</b> Natural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Nanda Devi and Valley of Flowers National Parks</h3>
+        <span class="coords-badge">30.7280° N, 79.6053° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Nanda Devi and Valley of Flowers National Parks" 
+         data-lat="30.728" 
+         data-lng="79.6053" 
+         data-location="Chamoli, Uttarakhand" 
+         data-slug="nanda"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Chamoli, Uttarakhand</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=30.728,79.6053" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=nanda" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://cdn.britannica.com/94/242894-004-82174228.jpg" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/59/142559-050-BBF97F6C/ghats-Bhagirathi-River-Gangotri-India-Uttarakhand.jpg" referrerpolicy="no-referrer">
+        <img src="https://images.unsplash.com/photo-1603058817990-2b9a9abbce86?auto=format&fit=crop&w=1000&q=80" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/94/242894-004-82174228.jpg" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/59/142559-050-BBF97F6C/ghats-Bhagirathi-River-Gangotri-India-Uttarakhand.jpg" referrerpolicy="no-referrer">
+        <img src="https://images.unsplash.com/photo-1603058817990-2b9a9abbce86?auto=format&fit=crop&w=1000&q=80" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/94/242894-004-82174228.jpg" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/59/142559-050-BBF97F6C/ghats-Bhagirathi-River-Gangotri-India-Uttarakhand.jpg" referrerpolicy="no-referrer">
+        <img src="https://images.unsplash.com/photo-1603058817990-2b9a9abbce86?auto=format&fit=crop&w=1000&q=80" referrerpolicy="no-referrer">
+        <img src="https://cdn.britannica.com/94/242894-004-82174228.jpg" referrerpolicy="no-referrer">
+    </div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>

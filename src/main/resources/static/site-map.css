@@ -1,0 +1,246 @@
+/* ========================================================
+   UNESCO Heritage Sites - Terracotta In-Page Map & Site Styling
+   ======================================================== */
+
+@import url('terracotta-theme.css');
+
+/* Individual page headers and navigation override for Terracotta Theme */
+header {
+    background-color: var(--terracotta-primary) !important;
+    color: #ffffff !important;
+    text-align: center;
+    padding: 24px 20px !important;
+}
+
+header h1 {
+    font-family: var(--font-heading) !important;
+    letter-spacing: 1px;
+    margin: 0 0 6px 0;
+}
+
+header p {
+    color: var(--text-light-cream) !important;
+    margin: 0;
+    font-size: 14px;
+}
+
+nav {
+    background-color: var(--terracotta-primary) !important;
+    padding: 8px 16px !important;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+nav a {
+    color: #ffffff !important;
+    margin: 0 6px !important;
+    padding: 6px 14px;
+    text-decoration: none;
+    font-weight: 600 !important;
+    font-size: 13.5px;
+    border-radius: 6px;
+    transition: all 0.2s;
+    display: inline-block;
+}
+
+nav a:hover {
+    background: rgba(255, 255, 255, 0.18) !important;
+    color: #ffffff !important;
+}
+
+nav a.active {
+    background: var(--terracotta-active-pill) !important;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.25);
+    color: #ffffff !important;
+    border-bottom: none !important;
+}
+
+.text h2, .gallery h2 {
+    color: var(--terracotta-primary) !important;
+    font-family: var(--font-heading);
+}
+
+footer {
+    background-color: var(--terracotta-dark) !important;
+    color: var(--text-light-cream) !important;
+    border-top: 3px solid var(--terracotta-primary);
+}
+
+/* Map Card Section */
+.map-card-section {
+    width: 100%;
+    margin-top: 30px;
+    margin-bottom: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(139, 58, 34, 0.08);
+    overflow: hidden;
+    border: 1px solid var(--border-warm);
+    transition: box-shadow 0.3s ease;
+}
+
+.map-card-section:hover {
+    box-shadow: 0 6px 22px rgba(139, 58, 34, 0.12);
+}
+
+.map-card-header {
+    background: linear-gradient(135deg, #8B3A22 0%, #6E2612 100%);
+    color: #ffffff;
+    padding: 14px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.map-card-header h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #ffffff;
+    font-family: var(--font-heading);
+}
+
+.map-card-header .coords-badge {
+    background: rgba(255, 255, 255, 0.18);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-family: monospace;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+}
+
+.site-map-container {
+    width: 100%;
+    height: 380px;
+    background: #eef2f5;
+    position: relative;
+    z-index: 1;
+}
+
+.map-card-footer {
+    padding: 12px 20px;
+    background: #fdfaf6;
+    border-top: 1px solid var(--border-light);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.map-location-hint {
+    font-size: 13px;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.map-buttons-group {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.map-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.map-btn-outline {
+    background: #ffffff;
+    color: var(--terracotta-primary);
+    border: 1.5px solid var(--terracotta-primary);
+}
+
+.map-btn-outline:hover {
+    background: var(--terracotta-primary);
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+.map-btn-primary {
+    background: var(--terracotta-primary);
+    color: #ffffff;
+    border: 1.5px solid var(--terracotta-primary);
+}
+
+.map-btn-primary:hover {
+    background: var(--terracotta-light);
+    border-color: var(--terracotta-light);
+    transform: translateY(-1px);
+}
+
+/* Custom Marker & Leaflet adjustments */
+.leaflet-popup-content-wrapper {
+    border-radius: 8px !important;
+    padding: 4px !important;
+    box-shadow: 0 4px 20px rgba(139, 58, 34, 0.2) !important;
+}
+
+.leaflet-popup-content {
+    margin: 8px 12px !important;
+    line-height: 1.4 !important;
+    font-family: var(--font-ui) !important;
+}
+
+.custom-map-popup h4 {
+    margin: 0 0 6px 0;
+    color: var(--terracotta-primary);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.custom-map-popup p {
+    margin: 0 0 8px 0;
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+.custom-map-popup a {
+    display: inline-block;
+    color: var(--terracotta-primary);
+    font-weight: bold;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.custom-map-popup a:hover {
+    text-decoration: underline;
+    color: var(--terracotta-light);
+}
+
+@media (max-width: 600px) {
+    .site-map-container {
+        height: 280px;
+    }
+    .map-card-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .map-card-footer {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .map-buttons-group {
+        flex-direction: column;
+    }
+    .map-btn {
+        justify-content: center;
+    }
+}

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Qutub Minar</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.content{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.image{
+    flex:1;
+}
+
+.image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.text{
+    flex:1;
+}
+
+.text h2{
+    color:#8B0000;
+}
+
+.text p{
+    line-height:1.8;
+    color:#333;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    color:white;
+    margin-top:20px;
+}
+
+.gallery{
+    width:100%;
+    margin-top:50px;
+}
+
+.gallery h2{
+    text-align:center;
+    color:#8B0000;
+    margin-bottom:20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+</style>
+
+
+    <!-- Leaflet CSS & Site Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="site-map.css" />
+</head>
+<body>
+
+<header>
+<h1>Qutub Minar</h1>
+<p>UNESCO World Heritage Site</p>
+</header>
+
+<nav>
+    <a href="home">Home</a> 
+    <a href="category">Gallery</a>
+    <a href="unesco">UNESCO Sites</a>
+    <a href="map">Interactive Map</a>
+</nav>
+
+<div class="container">
+
+<div class="content">
+
+<div class="image">
+<img src="https://whc.unesco.org/uploads/thumbs/site_0233_0001-1200-630-20151104153142-q70.webp" alt="Qutub Minar" referrerpolicy="no-referrer">
+</div>
+
+<div class="text">
+
+<h2>About</h2>
+<p>
+Qutub Minar is located in Delhi, India, and is the tallest brick minaret in the world.
+It is one of the most famous historical monuments in India and a symbol of Indo-Islamic architecture.
+</p>
+
+<h2>History</h2>
+<p>
+Qutb Minar, built of red and buff sandstone, is the tallest tower in India with a height of 72.5 m. It was started in 1199 by Qutb-ud-Din Aibak and completed by Iltutmish, with later repairs by Firuz Shah Tughlaq and others. The tower has five storeys, each with projecting balconies supported by decorated stone brackets.
+<br><br>
+The minar contains inscriptions in Arabic and Nagari that describe its history. It was originally built for the mu’azzin to call people for prayer.
+<br><br>
+Nearby is the Quwwat-ul-Islam Mosque, the earliest mosque in Delhi, built using materials from demolished Hindu and Jain temples. The complex also includes the famous Iron Pillar, known for its ancient Sanskrit inscription and rust-resistant metal.
+<br><br>
+Other important structures in the complex are Iltutmish’s Tomb, Ala’i Darwaza (an early example of true Islamic architecture), and the unfinished Ala’i Minar.
+<br><br>
+The Qutb complex represents early Indo-Islamic architecture and is one of the most important historical sites in India.
+</p>
+
+<h2>Architecture</h2>
+<p>
+The tower is made of red sandstone and marble and stands about 73 meters tall.
+It has five storeys with balconies and is decorated with intricate carvings and Quranic inscriptions.
+The Qutub complex also includes the Iron Pillar and other historical structures.
+</p>
+
+<h2>Importance</h2>
+<p>
+Qutub Minar is a UNESCO World Heritage Site and an important example of early Islamic architecture in India.
+It attracts millions of tourists every year and represents India's rich cultural heritage.
+</p>
+
+<h2>Quick Information</h2>
+<p>
+<b>Location:</b> Delhi, India<br>
+<b>Famous For:</b> Tallest Brick Minaret<br>
+<b>UNESCO Year:</b> 1993<br>
+<b>Type:</b> Cultural Heritage Site
+</p>
+
+<!-- MAP SECTION -->
+<div class="map-card-section">
+    <div class="map-card-header">
+        <h3>📍 Location Map: Qutb Minar and its Monuments</h3>
+        <span class="coords-badge">28.5244° N, 77.1855° E</span>
+    </div>
+    <div id="site-map" 
+         class="site-map-container"
+         data-name="Qutb Minar and its Monuments" 
+         data-lat="28.5244" 
+         data-lng="77.1855" 
+         data-location="Delhi" 
+         data-slug="qutub"></div>
+    <div class="map-card-footer">
+        <div class="map-location-hint">📌 Delhi</div>
+        <div class="map-buttons-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=28.5244,77.1855" target="_blank" class="map-btn map-btn-outline">Open in Google Maps ↗</a>
+            <a href="map?site=qutub" class="map-btn map-btn-primary">Explore on India UNESCO Map 🗺️</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+<div class="container">
+    <div class="gallery">
+        <h2>Photo Gallery</h2>
+        <div class="gallery-grid">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0233_0001-1200-630-20151104153142-q70.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0233_0002-360-360-20151104153143.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0233_0003-360-360-20151104153144.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0233_0004-360-360-20151104153145.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0233_0005-360-360-20151104153145.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0233_0006-360-360-20151104153147.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0233_0007-360-360-20151104153148.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0233_0008-360-360-20151104153149.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0233_0010-360-360-20151104153151.webp" referrerpolicy="no-referrer">
+            <img src="https://whc.unesco.org/uploads/thumbs/site_0233_0011-360-360-20151104153152.webp" referrerpolicy="no-referrer">
+        </div>
+    </div>
+</div>
+
+</div>
+</div>
+
+<footer>
+<p>© 2026 Historical Places of India</p>
+</footer>
+
+
+<!-- Leaflet JS & Map Script -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="site-map.js"></script>
+</body>
+</html>
